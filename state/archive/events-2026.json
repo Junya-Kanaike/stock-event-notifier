@@ -6566,5 +6566,209 @@
         "吸収規模80億円未満"
       ]
     }
+  },
+  {
+    "id": "ipo-652A-2026-10-30",
+    "type": "ipo",
+    "code": "652A",
+    "name": "トグルホールディングス",
+    "market": "グロース",
+    "margin": "信用",
+    "announced_at": "2026-09-28T18:15:10.126337+09:00",
+    "detail": {
+      "listing_date": "2026-10-30",
+      "eligible_notified": true
+    },
+    "schedule": [
+      {
+        "date": "2026-10-29",
+        "label": "listing-1bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "sent_at": "2026-10-29T06:00:47.268934+09:00",
+        "sent_by": "40768242231",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-30",
+        "label": "listing_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "sent_at": "2026-10-30T06:01:06.230265+09:00",
+        "sent_by": "40954070310",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "bunbai-138A-2026-10-14",
+    "type": "bunbai",
+    "code": "138A",
+    "name": "光フードサービス",
+    "market": "グロース",
+    "margin": "信用",
+    "announced_at": "2026-10-14T15:30:00+09:00",
+    "detail": {
+      "execution_date": "2026-10-22",
+      "execution_date_raw": "分売実施日 株数 分売値段 買付申込数量の限度 2026年10月22日（木） 40,000株 2,867円 500株 （ご参考）2026年10月21日（水）にお知らせいたしました内容は、以下のとおりです。 1. 分 売 予 定 株 式 数 40,000株 2. 分 売 実 施 日 2026年10月22日（木） 3. 分 売 値 段 2,867円 4. 買付申",
+      "execution_date_confirmed": true,
+      "notification_tracking_started": true,
+      "eligible_notified": true
+    },
+    "schedule": [
+      {
+        "date": "2026-10-21",
+        "label": "execution-1bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "sent_at": "2026-10-21T06:00:55.746204+09:00",
+        "sent_by": "39496837011",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-22",
+        "label": "execution_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-22T06:00:32.341079+09:00",
+        "sent_by": "39675154845",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-29",
+        "label": "execution+5bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-29T06:00:47.132532+09:00",
+        "sent_by": "40768242231",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261009548539.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261016552304.pdf",
+    "source_title": "株式の立会外分売に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261009548539",
+        "relation": "source",
+        "title": "株式の立会外分売に関するお知らせ",
+        "announced_at": "2026-10-14T15:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261009548539.pdf",
+        "market": "東証・名証"
+      },
+      {
+        "id": "140120261016552258",
+        "relation": "execution",
+        "title": "株式の立会外分売実施に関するお知らせ",
+        "announced_at": "2026-10-21T16:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261016552258.pdf"
+      },
+      {
+        "id": "140120261016552304",
+        "relation": "completion",
+        "title": "株式の立会外分売終了に関するお知らせ",
+        "announced_at": "2026-10-22T10:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261016552304.pdf"
+      }
+    ],
+    "jpx_source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html",
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "po-9270-2026-10-30",
+    "type": "po",
+    "code": "9270",
+    "name": "バリュエンスホールディングス",
+    "market": "グロース",
+    "margin": "貸借",
+    "announced_at": "2026-10-30T16:00:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "both",
+      "source_stage": "announcement",
+      "size_oku": 42.1751,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "estimated",
+      "size_basis": "発表日終値×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": 1100000,
+      "secondary_sale_shares": 1100000,
+      "oa_shares": 330000,
+      "total_offered_shares": 2530000,
+      "share_breakdown_complete": true,
+      "oa_marker_present": true,
+      "issue_price_yen": null,
+      "sale_price_yen": null,
+      "offer_price_yen": null,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-11-10",
+      "pricing_date_end": "2026-11-13",
+      "pricing_date_raw": "2026年11月10日(火)から2026年11月13日(金)までの間のいずれかの日（以下「発行価格等決定日",
+      "pricing_date_confirmed": false,
+      "pricing_date_status": "provisional",
+      "settlement_date": "2026-11-17",
+      "settlement_date_end": "2026-11-20",
+      "settlement_date_raw": "受渡期日2026年11月17日(火)から2026年11月20日(金)までの間のいずれかの日",
+      "settlement_estimated": false,
+      "settlement_date_status": "provisional",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 1667.0,
+      "reference_close_date": "2026-10-30",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 4217510000,
+      "estimated_size_oku": 42.1751,
+      "effective_size_yen": 4217510000,
+      "calculation_missing_fields": [],
+      "canceled": true,
+      "cancel_reason": "新株式発行及び株式売出しの中止に関するお知らせ"
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261029560249.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261110571142.pdf",
+    "source_title": "新株式発行及び株式売出し並びに親会社以外の支配株主の異動に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261029560249",
+        "relation": "source",
+        "title": "新株式発行及び株式売出し並びに親会社以外の支配株主の異動に関するお知らせ",
+        "announced_at": "2026-10-30T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261029560249.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261110571142",
+        "relation": "cancellation",
+        "title": "新株式発行及び株式売出しの中止に関するお知らせ",
+        "announced_at": "2026-11-10T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261110571142.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "吸収規模80億円未満"
+      ]
+    }
   }
 ]
