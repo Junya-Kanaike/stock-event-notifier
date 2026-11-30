@@ -4060,8 +4060,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4422,8 +4422,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4846,8 +4846,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -7691,8 +7691,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8564,7 +8564,7 @@
       "last_checked_date": "2026-11-30",
       "last_success_date": "2026-11-30",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-11-30T11:03:36.137184+09:00",
+      "last_success_at": "2026-11-30T11:15:02.309966+09:00",
       "by_date": {
         "2026-11-02": {
           "checked_at": "2026-11-04T21:57:00.622342+09:00",
@@ -8669,20 +8669,20 @@
           "last_success_at": "2026-11-27T19:51:33.867577+09:00"
         },
         "2026-11-27": {
-          "checked_at": "2026-11-30T11:03:35.199865+09:00",
+          "checked_at": "2026-11-30T11:14:59.874956+09:00",
           "count": 258,
           "status": "success",
-          "last_success_at": "2026-11-30T11:03:35.199865+09:00"
+          "last_success_at": "2026-11-30T11:14:59.874956+09:00"
         },
         "2026-11-30": {
-          "checked_at": "2026-11-30T11:03:36.136975+09:00",
+          "checked_at": "2026-11-30T11:15:02.309755+09:00",
           "count": 14,
           "status": "success",
-          "last_success_at": "2026-11-30T11:03:36.136975+09:00"
+          "last_success_at": "2026-11-30T11:15:02.309755+09:00"
         }
       },
-      "last_checked_at": "2026-11-30T11:03:36.136975+09:00",
-      "last_complete_poll_at": "2026-11-30T11:03:36.137190+09:00"
+      "last_checked_at": "2026-11-30T11:15:02.309755+09:00",
+      "last_complete_poll_at": "2026-11-30T11:15:02.309973+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-11-30",
@@ -8992,11 +8992,11 @@
       "last_success_at": "2026-11-30T11:11:03.668636+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-11-30T11:03:31.488864+09:00",
-      "last_finished_at": "2026-11-30T11:03:36.163108+09:00",
+      "last_started_at": "2026-11-30T11:14:56.188544+09:00",
+      "last_finished_at": "2026-11-30T11:15:02.325884+09:00",
       "status": "success",
-      "run_id": "46338464174",
-      "last_success_at": "2026-11-30T11:03:36.163108+09:00"
+      "run_id": "46339654567",
+      "last_success_at": "2026-11-30T11:15:02.325884+09:00"
     }
   },
   "notification_log": [
