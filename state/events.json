@@ -5178,7 +5178,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563800.pdf|https://www.release.tdnet.info/inbs/140120261111574098.pdf",
-        "calculation_recovery_attempt_date": "2026-11-30",
+        "calculation_recovery_attempt_date": "2026-12-01",
         "latest_source_stage": "pricing"
       },
       "schedule": [],
@@ -5335,7 +5335,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563441.pdf|https://www.release.tdnet.info/inbs/140120261113580177.pdf",
-        "calculation_recovery_attempt_date": "2026-11-30",
+        "calculation_recovery_attempt_date": "2026-12-01",
         "latest_source_stage": "pricing"
       },
       "schedule": [],
@@ -8658,10 +8658,10 @@
   ],
   "source_health": {
     "tdnet": {
-      "last_checked_date": "2026-11-30",
-      "last_success_date": "2026-11-30",
+      "last_checked_date": "2026-12-01",
+      "last_success_date": "2026-12-01",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-11-30T19:56:43.605041+09:00",
+      "last_success_at": "2026-12-01T04:42:34.884339+09:00",
       "by_date": {
         "2026-11-02": {
           "checked_at": "2026-11-04T21:57:00.622342+09:00",
@@ -8772,14 +8772,20 @@
           "last_success_at": "2026-11-30T19:56:42.665727+09:00"
         },
         "2026-11-30": {
-          "checked_at": "2026-11-30T19:56:43.604791+09:00",
+          "checked_at": "2026-12-01T04:42:33.934250+09:00",
           "count": 270,
           "status": "success",
-          "last_success_at": "2026-11-30T19:56:43.604791+09:00"
+          "last_success_at": "2026-12-01T04:42:33.934250+09:00"
+        },
+        "2026-12-01": {
+          "checked_at": "2026-12-01T04:42:34.884103+09:00",
+          "count": 0,
+          "status": "success",
+          "last_success_at": "2026-12-01T04:42:34.884103+09:00"
         }
       },
-      "last_checked_at": "2026-11-30T19:56:43.604791+09:00",
-      "last_complete_poll_at": "2026-11-30T19:56:43.605047+09:00"
+      "last_checked_at": "2026-12-01T04:42:34.884103+09:00",
+      "last_complete_poll_at": "2026-12-01T04:42:34.884345+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-11-30",
@@ -8798,8 +8804,8 @@
       "last_success_at": "2026-11-27T16:16:38.559704+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T17:14:00.859729+09:00"
+      "last_success_date": "2026-12-01",
+      "last_success_at": "2026-12-01T04:42:30.905905+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-11-30",
@@ -9090,11 +9096,11 @@
       "last_success_at": "2026-11-30T11:11:03.668636+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-11-30T19:56:40.180128+09:00",
-      "last_finished_at": "2026-11-30T19:56:43.624113+09:00",
+      "last_started_at": "2026-12-01T04:42:29.434380+09:00",
+      "last_finished_at": "2026-12-01T04:42:34.907947+09:00",
       "status": "success",
-      "run_id": "46404637322",
-      "last_success_at": "2026-11-30T19:56:43.624113+09:00"
+      "run_id": "46498117802",
+      "last_success_at": "2026-12-01T04:42:34.907947+09:00"
     }
   },
   "notification_log": [
