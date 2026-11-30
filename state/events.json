@@ -4060,8 +4060,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4422,8 +4422,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4846,8 +4846,8 @@
         "record_date_raw": "基準日2026年11月30日",
         "rights_final_date": "2026-11-26",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -7691,8 +7691,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8686,15 +8686,15 @@
     },
     "jpx_master": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:39.379549+09:00"
+      "last_success_at": "2026-11-30T11:10:58.456830+09:00"
     },
     "jpx_margin": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:40.234107+09:00"
+      "last_success_at": "2026-11-30T11:10:59.418113+09:00"
     },
     "jpx_ex_rights": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:42.986943+09:00"
+      "last_success_at": "2026-11-30T11:11:03.089517+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-11-27",
@@ -8702,15 +8702,15 @@
     },
     "traders_split": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:42.320532+09:00"
+      "last_success_at": "2026-11-30T11:11:02.363336+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:43.460074+09:00"
+      "last_success_at": "2026-11-30T11:11:03.290621+09:00"
     },
     "jpx_bunbai": {
       "last_success_date": "2026-11-30",
-      "last_success_at": "2026-11-30T05:40:43.871173+09:00"
+      "last_success_at": "2026-11-30T11:11:03.667176+09:00"
     }
   },
   "schema_version": 2,
@@ -8985,11 +8985,11 @@
       "last_success_at": "2026-11-30T11:07:31.530644+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-11-30T05:40:38.481886+09:00",
-      "last_finished_at": "2026-11-30T05:40:43.872327+09:00",
+      "last_started_at": "2026-11-30T11:10:57.602756+09:00",
+      "last_finished_at": "2026-11-30T11:11:03.668636+09:00",
       "status": "success",
-      "run_id": "46307822913",
-      "last_success_at": "2026-11-30T05:40:43.872327+09:00"
+      "run_id": "46339251528",
+      "last_success_at": "2026-11-30T11:11:03.668636+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-11-30T11:03:31.488864+09:00",
