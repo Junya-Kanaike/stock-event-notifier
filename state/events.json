@@ -7490,9 +7490,13 @@
         {
           "date": "2026-12-01",
           "label": "pricing_day+1",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "8152ed6a5da421981caba3d1f5432613faad2c9b8cc9141c283037b587424522",
+          "sent_at": "2026-12-01T06:00:57.711690+09:00",
+          "sent_by": "46512138399",
+          "reference_only": false
         },
         {
           "date": "2026-12-02",
@@ -7813,9 +7817,13 @@
         {
           "date": "2026-12-01",
           "label": "pricing_day",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "62bcab36be7af947b8d7a3e28eb8e8d6b6e4890aaaa45c638b6bb0f8f9a5f901",
+          "sent_at": "2026-12-01T06:00:57.523482+09:00",
+          "sent_by": "46512138399",
+          "reference_only": false
         },
         {
           "date": "2026-12-02",
@@ -8067,9 +8075,13 @@
         {
           "date": "2026-12-01",
           "label": "execution_day",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "2295da65b2235976e1db7edb2c62b5411352dc15ac2880d29dfd482928405f8c",
+          "sent_at": "2026-12-01T06:00:57.325806+09:00",
+          "sent_by": "46512138399",
+          "reference_only": false
         },
         {
           "date": "2026-12-08",
@@ -8819,10 +8831,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-10-17": {
-      "success": 1,
-      "failure": 0
-    },
     "2026-10-18": {
       "success": 1,
       "failure": 0
@@ -8998,6 +9006,10 @@
     "2026-11-30": {
       "success": 6,
       "failure": 0
+    },
+    "2026-12-01": {
+      "success": 3,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9083,11 +9095,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-11-30T22:01:19.692285+09:00",
-      "last_finished_at": "2026-11-30T22:01:19.717697+09:00",
+      "last_started_at": "2026-12-01T06:00:57.231144+09:00",
+      "last_finished_at": "2026-12-01T06:00:57.899823+09:00",
       "status": "success",
-      "run_id": "46424169619",
-      "last_success_at": "2026-11-30T22:01:19.717697+09:00"
+      "run_id": "46512138399",
+      "last_success_at": "2026-12-01T06:00:57.899823+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-01T05:41:09.651635+09:00",
@@ -11498,6 +11510,42 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "46309641418"
+    },
+    {
+      "event_id": "bunbai-3024-2026-11-24",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-01",
+      "label": "execution_day",
+      "attempted_at": "2026-12-01T06:00:57.325806+09:00",
+      "outcome": "accepted",
+      "notification_id": "2295da65b2235976e1db7edb2c62b5411352dc15ac2880d29dfd482928405f8c",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46512138399"
+    },
+    {
+      "event_id": "po-6479-2026-11-20",
+      "channel": "po",
+      "scheduled_for": "2026-12-01",
+      "label": "pricing_day",
+      "attempted_at": "2026-12-01T06:00:57.523482+09:00",
+      "outcome": "accepted",
+      "notification_id": "62bcab36be7af947b8d7a3e28eb8e8d6b6e4890aaaa45c638b6bb0f8f9a5f901",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46512138399"
+    },
+    {
+      "event_id": "po-9065-2026-11-19",
+      "channel": "po",
+      "scheduled_for": "2026-12-01",
+      "label": "pricing_day+1",
+      "attempted_at": "2026-12-01T06:00:57.711690+09:00",
+      "outcome": "accepted",
+      "notification_id": "8152ed6a5da421981caba3d1f5432613faad2c9b8cc9141c283037b587424522",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46512138399"
     }
   ],
   "delivery_receipt_artifacts": [
