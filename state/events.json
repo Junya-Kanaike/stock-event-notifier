@@ -5141,8 +5141,12 @@
         {
           "date": "2026-12-02",
           "label": "listing-1bd",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "23047c08bb2199e344eac3d10614f397c86536465c9d316a2da92a752a0ac31d",
+          "sent_at": "2026-12-02T06:01:17.740320+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         },
         {
           "date": "2026-12-03",
@@ -7118,9 +7122,13 @@
         {
           "date": "2026-12-02",
           "label": "execution+5bd",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "3b3e3d537a39b234ac96bd4c5845228283d4e28de26c74a7fb7041758fb6e4db",
+          "sent_at": "2026-12-02T06:01:17.554345+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         }
       ],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261113578361.pdf",
@@ -7703,9 +7711,13 @@
         {
           "date": "2026-12-02",
           "label": "pricing_day+2",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "97765d39c9b3e855aaaf474a1c9a065c03355cdaed9b2e6429522836257c452e",
+          "sent_at": "2026-12-02T06:01:18.600126+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         },
         {
           "date": "2026-12-07",
@@ -8033,9 +8045,13 @@
         {
           "date": "2026-12-02",
           "label": "pricing_day+1",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "a6f0c56bbdf023ed8dfdb9a385a3f902c86733af18b2d4b1b5c8e424c1606618",
+          "sent_at": "2026-12-02T06:01:18.104221+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         },
         {
           "date": "2026-12-03",
@@ -8201,9 +8217,13 @@
         {
           "date": "2026-12-02",
           "label": "pricing_day",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "bd548af190ddb434b04a8455a661a741b6bc6878ffe12b5bdae1a9ae1b225ecf",
+          "sent_at": "2026-12-02T06:01:18.400338+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         },
         {
           "date": "2026-12-03",
@@ -8434,9 +8454,13 @@
         {
           "date": "2026-12-02",
           "label": "settlement",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "5439b11305085b99098c33127207dedff73679c9c6d79c0f6213e2214e2263eb",
+          "sent_at": "2026-12-02T06:01:17.922231+09:00",
+          "sent_by": "46744168761",
+          "reference_only": false
         },
         {
           "date": "2026-12-30",
@@ -9168,10 +9192,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-10-18": {
-      "success": 1,
-      "failure": 0
-    },
     "2026-10-19": {
       "success": 11,
       "failure": 0
@@ -9347,6 +9367,10 @@
     "2026-12-01": {
       "success": 7,
       "failure": 0
+    },
+    "2026-12-02": {
+      "success": 6,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9433,11 +9457,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-02T05:31:55.977304+09:00",
-      "last_finished_at": "2026-12-02T05:31:56.002262+09:00",
+      "last_started_at": "2026-12-02T06:01:17.490545+09:00",
+      "last_finished_at": "2026-12-02T06:01:18.812529+09:00",
       "status": "success",
-      "run_id": "46738716076",
-      "last_success_at": "2026-12-02T05:31:56.002262+09:00"
+      "run_id": "46744168761",
+      "last_success_at": "2026-12-02T06:01:18.812529+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-02T05:41:14.033939+09:00",
@@ -11884,6 +11908,78 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "46512138399"
+    },
+    {
+      "event_id": "bunbai-7217-2026-11-13",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-02",
+      "label": "execution+5bd",
+      "attempted_at": "2026-12-02T06:01:17.554345+09:00",
+      "outcome": "accepted",
+      "notification_id": "3b3e3d537a39b234ac96bd4c5845228283d4e28de26c74a7fb7041758fb6e4db",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
+    },
+    {
+      "event_id": "ipo-669A-2026-12-03",
+      "channel": "ipo",
+      "scheduled_for": "2026-12-02",
+      "label": "listing-1bd",
+      "attempted_at": "2026-12-02T06:01:17.740320+09:00",
+      "outcome": "accepted",
+      "notification_id": "23047c08bb2199e344eac3d10614f397c86536465c9d316a2da92a752a0ac31d",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
+    },
+    {
+      "event_id": "po-166A-2026-11-25",
+      "channel": "po",
+      "scheduled_for": "2026-12-02",
+      "label": "settlement",
+      "attempted_at": "2026-12-02T06:01:17.922231+09:00",
+      "outcome": "accepted",
+      "notification_id": "5439b11305085b99098c33127207dedff73679c9c6d79c0f6213e2214e2263eb",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
+    },
+    {
+      "event_id": "po-6479-2026-11-20",
+      "channel": "po",
+      "scheduled_for": "2026-12-02",
+      "label": "pricing_day+1",
+      "attempted_at": "2026-12-02T06:01:18.104221+09:00",
+      "outcome": "accepted",
+      "notification_id": "a6f0c56bbdf023ed8dfdb9a385a3f902c86733af18b2d4b1b5c8e424c1606618",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
+    },
+    {
+      "event_id": "po-6925-2026-11-20",
+      "channel": "po",
+      "scheduled_for": "2026-12-02",
+      "label": "pricing_day",
+      "attempted_at": "2026-12-02T06:01:18.400338+09:00",
+      "outcome": "accepted",
+      "notification_id": "bd548af190ddb434b04a8455a661a741b6bc6878ffe12b5bdae1a9ae1b225ecf",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
+    },
+    {
+      "event_id": "po-9065-2026-11-19",
+      "channel": "po",
+      "scheduled_for": "2026-12-02",
+      "label": "pricing_day+2",
+      "attempted_at": "2026-12-02T06:01:18.600126+09:00",
+      "outcome": "accepted",
+      "notification_id": "97765d39c9b3e855aaaf474a1c9a065c03355cdaed9b2e6429522836257c452e",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "46744168761"
     }
   ],
   "delivery_receipt_artifacts": [
