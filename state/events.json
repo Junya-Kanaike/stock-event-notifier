@@ -2952,7 +2952,8 @@
     "140120261201590285",
     "140120261202590412",
     "140120261202590729",
-    "140120261202590861"
+    "140120261202590861",
+    "140120261202590879"
   ],
   "events": [
     {
@@ -5408,7 +5409,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563800.pdf|https://www.release.tdnet.info/inbs/140120261111574098.pdf",
-        "calculation_recovery_attempt_date": "2026-12-02",
+        "calculation_recovery_attempt_date": "2026-12-03",
         "latest_source_stage": "pricing"
       },
       "schedule": [],
@@ -5565,7 +5566,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563441.pdf|https://www.release.tdnet.info/inbs/140120261113580177.pdf",
-        "calculation_recovery_attempt_date": "2026-12-02",
+        "calculation_recovery_attempt_date": "2026-12-03",
         "latest_source_stage": "pricing"
       },
       "schedule": [],
@@ -7958,8 +7959,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9148,23 +9149,23 @@
       "name": "アンリツ",
       "market": "プライム",
       "margin": "貸借",
-      "announced_at": "2026-12-02T16:00:00+09:00",
+      "announced_at": "2026-12-02T23:10:00+09:00",
       "detail": {
-        "amount": "2,000億円",
+        "amount": "220億円",
         "canceled": false,
         "eligible_notified": true
       },
       "schedule": [],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590169.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261201590169.pdf",
-      "source_title": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590879.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261202590879.pdf",
+      "source_title": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行条件等の決定に関するお知らせ",
       "related_disclosures": [
         {
-          "id": "140120261201590169",
+          "id": "140120261202590879",
           "relation": "source",
-          "title": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行に関するお知らせ",
-          "announced_at": "2026-12-02T16:00:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590169.pdf",
+          "title": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行条件等の決定に関するお知らせ",
+          "announced_at": "2026-12-02T23:10:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590879.pdf",
           "market": "東証"
         }
       ],
@@ -9220,17 +9221,11 @@
   ],
   "source_health": {
     "tdnet": {
-      "last_checked_date": "2026-12-02",
-      "last_success_date": "2026-12-02",
+      "last_checked_date": "2026-12-03",
+      "last_success_date": "2026-12-03",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-02T19:55:05.638442+09:00",
+      "last_success_at": "2026-12-03T03:06:59.214228+09:00",
       "by_date": {
-        "2026-11-02": {
-          "checked_at": "2026-11-04T21:57:00.622342+09:00",
-          "count": 430,
-          "status": "success",
-          "last_success_at": "2026-11-04T21:57:00.622342+09:00"
-        },
         "2026-11-04": {
           "checked_at": "2026-11-05T22:26:09.436271+09:00",
           "count": 358,
@@ -9346,14 +9341,20 @@
           "last_success_at": "2026-12-02T19:55:04.832394+09:00"
         },
         "2026-12-02": {
-          "checked_at": "2026-12-02T19:55:05.638221+09:00",
-          "count": 145,
+          "checked_at": "2026-12-03T03:06:58.086630+09:00",
+          "count": 147,
           "status": "success",
-          "last_success_at": "2026-12-02T19:55:05.638221+09:00"
+          "last_success_at": "2026-12-03T03:06:58.086630+09:00"
+        },
+        "2026-12-03": {
+          "checked_at": "2026-12-03T03:06:59.214113+09:00",
+          "count": 0,
+          "status": "success",
+          "last_success_at": "2026-12-03T03:06:59.214113+09:00"
         }
       },
-      "last_checked_at": "2026-12-02T19:55:05.638221+09:00",
-      "last_complete_poll_at": "2026-12-02T19:55:05.638447+09:00"
+      "last_checked_at": "2026-12-03T03:06:59.214113+09:00",
+      "last_complete_poll_at": "2026-12-03T03:06:59.214232+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-03",
@@ -9386,10 +9387,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-10-19": {
-      "success": 11,
-      "failure": 0
-    },
     "2026-10-20": {
       "success": 4,
       "failure": 0
@@ -9565,6 +9562,10 @@
     "2026-12-02": {
       "success": 8,
       "failure": 0
+    },
+    "2026-12-03": {
+      "success": 1,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9666,11 +9667,11 @@
       "last_success_at": "2026-12-03T01:23:54.159388+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-02T19:55:01.394466+09:00",
-      "last_finished_at": "2026-12-02T19:55:05.658637+09:00",
+      "last_started_at": "2026-12-03T03:06:53.479716+09:00",
+      "last_finished_at": "2026-12-03T03:07:00.092943+09:00",
       "status": "success",
-      "run_id": "46865933504",
-      "last_success_at": "2026-12-02T19:55:05.658637+09:00"
+      "run_id": "46935660436",
+      "last_success_at": "2026-12-03T03:07:00.092943+09:00"
     }
   },
   "notification_log": [
