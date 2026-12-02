@@ -3460,44 +3460,6 @@
       }
     },
     {
-      "id": "ipo-653A-2026-11-02",
-      "type": "ipo",
-      "code": "653A",
-      "name": "MabGenesis（株）",
-      "market": "グロース",
-      "margin": "信用",
-      "announced_at": "2026-09-28T18:15:10.126251+09:00",
-      "detail": {
-        "listing_date": "2026-11-02",
-        "eligible_notified": true
-      },
-      "schedule": [
-        {
-          "date": "2026-10-30",
-          "label": "listing-1bd",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "sent_at": "2026-10-30T06:01:06.319155+09:00",
-          "sent_by": "40954070310",
-          "reference_only": false
-        },
-        {
-          "date": "2026-11-02",
-          "label": "listing_day",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "sent_at": "2026-11-02T06:00:51.325869+09:00",
-          "sent_by": "41349744176",
-          "reference_only": false
-        }
-      ],
-      "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
-      "eligibility": {
-        "status": "eligible",
-        "reasons": []
-      }
-    },
-    {
       "id": "split-6787-2026-09-28",
       "type": "split",
       "code": "6787",
@@ -7996,8 +7958,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9394,32 +9356,32 @@
       "last_complete_poll_at": "2026-12-02T19:55:05.638447+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T05:41:14.694215+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:51.190375+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T05:41:15.420932+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:51.875751+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T05:41:17.907014+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:53.617478+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-02",
       "last_success_at": "2026-12-02T15:43:24.780753+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T17:51:21.854839+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:53.205605+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T05:41:18.309565+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:53.829614+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-02",
-      "last_success_at": "2026-12-02T05:41:18.547803+09:00"
+      "last_success_date": "2026-12-03",
+      "last_success_at": "2026-12-03T01:23:54.158503+09:00"
     }
   },
   "schema_version": 2,
@@ -9697,11 +9659,11 @@
       "last_success_at": "2026-12-02T20:42:56.220442+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-02T05:41:14.033939+09:00",
-      "last_finished_at": "2026-12-02T05:41:18.548675+09:00",
+      "last_started_at": "2026-12-03T01:23:50.431217+09:00",
+      "last_finished_at": "2026-12-03T01:23:54.159388+09:00",
       "status": "success",
-      "run_id": "46740440407",
-      "last_success_at": "2026-12-02T05:41:18.548675+09:00"
+      "run_id": "46925089553",
+      "last_success_at": "2026-12-03T01:23:54.159388+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-02T19:55:01.394466+09:00",
