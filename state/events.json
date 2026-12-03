@@ -8041,8 +8041,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9461,32 +9461,32 @@
       "last_complete_poll_at": "2026-12-03T19:50:34.632764+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T05:41:21.437144+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:40:57.236395+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T05:41:22.444277+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:40:58.221920+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T05:41:24.647228+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:41:00.644895+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-02",
       "last_success_at": "2026-12-02T15:43:24.780753+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T17:50:28.214494+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:40:59.908889+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T05:41:24.950895+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:41:01.084922+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-03",
-      "last_success_at": "2026-12-03T05:41:25.298757+09:00"
+      "last_success_date": "2026-12-04",
+      "last_success_at": "2026-12-04T05:41:01.420960+09:00"
     }
   },
   "schema_version": 2,
@@ -9765,11 +9765,11 @@
       "last_success_at": "2026-12-03T22:17:13.498596+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-03T05:41:20.390562+09:00",
-      "last_finished_at": "2026-12-03T05:41:25.299904+09:00",
+      "last_started_at": "2026-12-04T05:40:56.326151+09:00",
+      "last_finished_at": "2026-12-04T05:41:01.421814+09:00",
       "status": "success",
-      "run_id": "46966040746",
-      "last_success_at": "2026-12-03T05:41:25.299904+09:00"
+      "run_id": "47198476884",
+      "last_success_at": "2026-12-04T05:41:01.421814+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-03T19:50:30.877566+09:00",
