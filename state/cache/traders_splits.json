@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-02T20:41:23.919893+00:00",
+  "fetched_at": "2026-12-03T02:47:39.953543+00:00",
   "data": {
     "9706": [
       {
@@ -38,6 +38,16 @@
         "name": "ＮＦ日経レハ",
         "rights_final_date": "2027-02-24",
         "ratio": "50",
+        "effective_date": "2027-03-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "9778": [
+      {
+        "code": "9778",
+        "name": "昴",
+        "rights_final_date": "2027-02-24",
+        "ratio": "2",
         "effective_date": "2027-03-01",
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }
