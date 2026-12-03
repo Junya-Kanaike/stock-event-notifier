@@ -9462,15 +9462,15 @@
     },
     "jpx_master": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:40:57.236395+09:00"
+      "last_success_at": "2026-12-04T05:42:43.731566+09:00"
     },
     "jpx_margin": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:40:58.221920+09:00"
+      "last_success_at": "2026-12-04T05:42:44.567867+09:00"
     },
     "jpx_ex_rights": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:41:00.644895+09:00"
+      "last_success_at": "2026-12-04T05:42:47.462729+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-02",
@@ -9478,15 +9478,15 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:40:59.908889+09:00"
+      "last_success_at": "2026-12-04T05:42:46.653970+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:41:01.084922+09:00"
+      "last_success_at": "2026-12-04T05:42:47.889714+09:00"
     },
     "jpx_bunbai": {
       "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T05:41:01.420960+09:00"
+      "last_success_at": "2026-12-04T05:42:48.518740+09:00"
     }
   },
   "schema_version": 2,
@@ -9765,11 +9765,11 @@
       "last_success_at": "2026-12-03T22:17:13.498596+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-04T05:40:56.326151+09:00",
-      "last_finished_at": "2026-12-04T05:41:01.421814+09:00",
+      "last_started_at": "2026-12-04T05:42:43.028967+09:00",
+      "last_finished_at": "2026-12-04T05:42:48.519442+09:00",
       "status": "success",
-      "run_id": "47198476884",
-      "last_success_at": "2026-12-04T05:41:01.421814+09:00"
+      "run_id": "47198805486",
+      "last_success_at": "2026-12-04T05:42:48.519442+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-03T19:50:30.877566+09:00",
