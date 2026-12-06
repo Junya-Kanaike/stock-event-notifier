@@ -7478,9 +7478,13 @@
         {
           "date": "2026-12-07",
           "label": "settlement",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "4566d744643bb8972b7fb1f23e48b59bedff26b217d772d07e4a4a993de6eb03",
+          "sent_at": "2026-12-07T06:00:29.293495+09:00",
+          "sent_by": "47701098930",
+          "reference_only": false
         },
         {
           "date": "2027-01-06",
@@ -9227,10 +9231,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-10-23": {
-      "success": 2,
-      "failure": 0
-    },
     "2026-10-24": {
       "success": 1,
       "failure": 0
@@ -9406,6 +9406,10 @@
     "2026-12-06": {
       "success": 1,
       "failure": 0
+    },
+    "2026-12-07": {
+      "success": 1,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9497,11 +9501,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-05T04:41:16.330845+09:00",
-      "last_finished_at": "2026-12-05T04:41:16.350950+09:00",
+      "last_started_at": "2026-12-07T06:00:29.200086+09:00",
+      "last_finished_at": "2026-12-07T06:00:29.388093+09:00",
       "status": "success",
-      "run_id": "47410849887",
-      "last_success_at": "2026-12-05T04:41:16.350950+09:00"
+      "run_id": "47701098930",
+      "last_success_at": "2026-12-07T06:00:29.388093+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-07T05:40:25.195239+09:00",
@@ -12104,6 +12108,18 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "47202023395"
+    },
+    {
+      "event_id": "po-9065-2026-11-19",
+      "channel": "po",
+      "scheduled_for": "2026-12-07",
+      "label": "settlement",
+      "attempted_at": "2026-12-07T06:00:29.293495+09:00",
+      "outcome": "accepted",
+      "notification_id": "4566d744643bb8972b7fb1f23e48b59bedff26b217d772d07e4a4a993de6eb03",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "47701098930"
     }
   ],
   "delivery_receipt_artifacts": [
