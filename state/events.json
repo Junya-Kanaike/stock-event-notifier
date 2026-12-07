@@ -3086,7 +3086,8 @@
     "140120261207592767",
     "140120261207592388",
     "140120261207592395",
-    "140120261207592738"
+    "140120261207592738",
+    "140120261201590019"
   ],
   "events": [
     {
@@ -9293,6 +9294,70 @@
           "吸収規模80億円未満"
         ]
       }
+    },
+    {
+      "id": "split-1950-2026-12-07",
+      "type": "split",
+      "code": "1950",
+      "name": "日本電設工業",
+      "market": "プライム",
+      "margin": "貸借",
+      "announced_at": "2026-12-07T18:00:00+09:00",
+      "detail": {
+        "ratio": "3",
+        "record_date": "2027-01-31",
+        "record_date_raw": "基準日2027年1月31日",
+        "rights_final_date": "2027-01-27",
+        "rights_final_date_raw": null,
+        "rights_final_source": "record_date_t_plus_2",
+        "rights_final_calculation_basis": "record_date_t_plus_2",
+        "rights_final_confirmed": false,
+        "rights_final_status": "provisional",
+        "rights_date_conflict": false,
+        "ex_right_date": "2027-01-28",
+        "effective_date": "2027-02-01",
+        "effective_date_raw": "効力発生日 2027年2月1日（月） （3）その他 今回の株式分割に際して、資本金の額の変更はありません。 1 / 3 2.株式分割に伴う定款の一部変更 （1）定款変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づき、2027年2月1日をもって、当社定款の一 部を変更いたします。 （2）定款変更の内容 変更内容は以下のとおりです。 （下線は",
+        "eligible_notified": true
+      },
+      "schedule": [
+        {
+          "date": "2027-01-27",
+          "label": "rights_final+0_after_close",
+          "sent": false,
+          "not_before_jst": "19:00"
+        },
+        {
+          "date": "2027-01-28",
+          "label": "rights_final+1_noon",
+          "sent": false,
+          "not_before_jst": "12:00",
+          "action_cutoff_jst": "15:30"
+        },
+        {
+          "date": "2027-02-03",
+          "label": "rights_final+5_preopen",
+          "sent": false,
+          "not_before_jst": "08:00",
+          "action_cutoff_jst": "09:00"
+        }
+      ],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590019.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261201590019.pdf",
+      "source_title": "株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261201590019",
+          "relation": "source",
+          "title": "株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ",
+          "announced_at": "2026-12-07T18:00:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590019.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "source_health": {
@@ -9300,7 +9365,7 @@
       "last_checked_date": "2026-12-07",
       "last_success_date": "2026-12-07",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-07T18:22:04.443963+09:00",
+      "last_success_at": "2026-12-07T18:32:49.688229+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9411,20 +9476,20 @@
           "last_success_at": "2026-12-04T22:23:49.486004+09:00"
         },
         "2026-12-04": {
-          "checked_at": "2026-12-07T18:22:03.272876+09:00",
+          "checked_at": "2026-12-07T18:32:48.703803+09:00",
           "count": 208,
           "status": "success",
-          "last_success_at": "2026-12-07T18:22:03.272876+09:00"
+          "last_success_at": "2026-12-07T18:32:48.703803+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-07T18:22:04.443713+09:00",
-          "count": 152,
+          "checked_at": "2026-12-07T18:32:49.688011+09:00",
+          "count": 154,
           "status": "success",
-          "last_success_at": "2026-12-07T18:22:04.443713+09:00"
+          "last_success_at": "2026-12-07T18:32:49.688011+09:00"
         }
       },
-      "last_checked_at": "2026-12-07T18:22:04.443713+09:00",
-      "last_complete_poll_at": "2026-12-07T18:22:04.443969+09:00"
+      "last_checked_at": "2026-12-07T18:32:49.688011+09:00",
+      "last_complete_poll_at": "2026-12-07T18:32:49.688236+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-07",
@@ -9741,11 +9806,11 @@
       "last_success_at": "2026-12-07T11:02:12.615540+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-07T18:21:59.770125+09:00",
-      "last_finished_at": "2026-12-07T18:22:04.465976+09:00",
+      "last_started_at": "2026-12-07T18:32:46.041915+09:00",
+      "last_finished_at": "2026-12-07T18:32:49.957320+09:00",
       "status": "success",
-      "run_id": "47789172586",
-      "last_success_at": "2026-12-07T18:22:04.465976+09:00"
+      "run_id": "47790988977",
+      "last_success_at": "2026-12-07T18:32:49.957320+09:00"
     }
   },
   "notification_log": [
