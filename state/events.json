@@ -7728,8 +7728,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "jpx_ex_rights",
-        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9382,7 +9382,7 @@
       "last_checked_date": "2026-12-08",
       "last_success_date": "2026-12-08",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-08T05:12:18.940061+09:00",
+      "last_success_at": "2026-12-08T08:00:49.320463+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9499,20 +9499,20 @@
           "last_success_at": "2026-12-07T19:58:38.097174+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-08T05:12:17.937525+09:00",
+          "checked_at": "2026-12-08T08:00:48.069798+09:00",
           "count": 156,
           "status": "success",
-          "last_success_at": "2026-12-08T05:12:17.937525+09:00"
+          "last_success_at": "2026-12-08T08:00:48.069798+09:00"
         },
         "2026-12-08": {
-          "checked_at": "2026-12-08T05:12:18.939858+09:00",
+          "checked_at": "2026-12-08T08:00:49.320312+09:00",
           "count": 0,
           "status": "success",
-          "last_success_at": "2026-12-08T05:12:18.939858+09:00"
+          "last_success_at": "2026-12-08T08:00:49.320312+09:00"
         }
       },
-      "last_checked_at": "2026-12-08T05:12:18.939858+09:00",
-      "last_complete_poll_at": "2026-12-08T05:12:18.940070+09:00"
+      "last_checked_at": "2026-12-08T08:00:49.320312+09:00",
+      "last_complete_poll_at": "2026-12-08T08:00:49.320469+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-08",
@@ -9830,11 +9830,11 @@
       "last_success_at": "2026-12-08T05:41:22.969019+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-08T05:12:12.349205+09:00",
-      "last_finished_at": "2026-12-08T05:12:18.966871+09:00",
+      "last_started_at": "2026-12-08T08:00:44.843452+09:00",
+      "last_finished_at": "2026-12-08T08:00:49.328060+09:00",
       "status": "success",
-      "run_id": "47908543567",
-      "last_success_at": "2026-12-08T05:12:18.966871+09:00"
+      "run_id": "47939983586",
+      "last_success_at": "2026-12-08T08:00:49.328060+09:00"
     }
   },
   "notification_log": [
