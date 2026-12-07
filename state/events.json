@@ -3081,7 +3081,8 @@
     "140120261207592672",
     "140120261207592708",
     "140120261207592714",
-    "140120261203591266"
+    "140120261203591266",
+    "140120261207592740"
   ],
   "events": [
     {
@@ -8833,15 +8834,37 @@
       "margin": "貸借",
       "announced_at": "2026-12-01T16:00:00+09:00",
       "detail": {
-        "execution_date": null,
-        "execution_date_raw": null,
-        "execution_date_confirmed": false,
+        "execution_date": "2026-12-08",
+        "execution_date_raw": "分売実施日 2026年12月8日(火) 3 分売の値段 802円 4 買付申込数量の限度 買付顧客一人につき10,000株（売買単位:100株） 5 実施取引所 東京証券取引所 本件立会外分売は、流通株式比率を向上させ、流動性を高めるとともに、株 6 実施の目的 主層の拡大及び多様化を図るものです。 ＜ご参考＞ 1 分売値段の算定基準日及びその価格 2026",
+        "execution_date_confirmed": true,
         "notification_tracking_started": true,
-        "pending_notified": true
+        "pending_notified": true,
+        "eligible_notified": true
       },
-      "schedule": [],
+      "schedule": [
+        {
+          "date": "2026-12-07",
+          "label": "execution-1bd",
+          "sent": false,
+          "not_before_jst": "06:00"
+        },
+        {
+          "date": "2026-12-08",
+          "label": "execution_day",
+          "sent": false,
+          "not_before_jst": "06:00",
+          "action_cutoff_jst": "09:00"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "execution+5bd",
+          "sent": false,
+          "not_before_jst": "06:00",
+          "action_cutoff_jst": "09:00"
+        }
+      ],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589329.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261201589329.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592740.pdf",
       "source_title": "株式の立会外分売に関するお知らせ",
       "related_disclosures": [
         {
@@ -8851,13 +8874,19 @@
           "announced_at": "2026-12-01T16:00:00+09:00",
           "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589329.pdf",
           "market": "東証"
+        },
+        {
+          "id": "140120261207592740",
+          "relation": "execution",
+          "title": "株式の立会外分売実施に関するお知らせ",
+          "announced_at": "2026-12-07T16:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592740.pdf",
+          "market": "東証"
         }
       ],
       "eligibility": {
-        "status": "pending",
-        "reasons": [
-          "分売実施日未取得"
-        ]
+        "status": "eligible",
+        "reasons": []
       }
     },
     {
@@ -9239,7 +9268,7 @@
       "last_checked_date": "2026-12-07",
       "last_success_date": "2026-12-07",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-07T16:34:20.722198+09:00",
+      "last_success_at": "2026-12-07T16:44:43.389546+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9350,20 +9379,20 @@
           "last_success_at": "2026-12-04T22:23:49.486004+09:00"
         },
         "2026-12-04": {
-          "checked_at": "2026-12-07T16:34:20.021244+09:00",
+          "checked_at": "2026-12-07T16:44:42.419240+09:00",
           "count": 208,
           "status": "success",
-          "last_success_at": "2026-12-07T16:34:20.021244+09:00"
+          "last_success_at": "2026-12-07T16:44:42.419240+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-07T16:34:20.721962+09:00",
-          "count": 129,
+          "checked_at": "2026-12-07T16:44:43.389333+09:00",
+          "count": 133,
           "status": "success",
-          "last_success_at": "2026-12-07T16:34:20.721962+09:00"
+          "last_success_at": "2026-12-07T16:44:43.389333+09:00"
         }
       },
-      "last_checked_at": "2026-12-07T16:34:20.721962+09:00",
-      "last_complete_poll_at": "2026-12-07T16:34:20.722204+09:00"
+      "last_checked_at": "2026-12-07T16:44:43.389333+09:00",
+      "last_complete_poll_at": "2026-12-07T16:44:43.389552+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-07",
@@ -9573,7 +9602,7 @@
       "failure": 0
     },
     "2026-12-07": {
-      "success": 1,
+      "success": 2,
       "failure": 0
     }
   },
@@ -9680,11 +9709,11 @@
       "last_success_at": "2026-12-07T11:02:12.615540+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-07T16:34:17.129981+09:00",
-      "last_finished_at": "2026-12-07T16:34:20.749355+09:00",
+      "last_started_at": "2026-12-07T16:44:38.980171+09:00",
+      "last_finished_at": "2026-12-07T16:44:43.734999+09:00",
       "status": "success",
-      "run_id": "47772823417",
-      "last_success_at": "2026-12-07T16:34:20.749355+09:00"
+      "run_id": "47774276218",
+      "last_success_at": "2026-12-07T16:44:43.734999+09:00"
     }
   },
   "notification_log": [
