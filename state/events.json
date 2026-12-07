@@ -3064,7 +3064,18 @@
     "140120261202590433",
     "140120261207592351",
     "140120261207592481",
-    "140120261207592668"
+    "140120261207592668",
+    "140120261201589707",
+    "140120261204591664",
+    "140120261204592019",
+    "140120261204592083",
+    "140120261207592324",
+    "140120261207592471",
+    "140120261207592495",
+    "140120261207592508",
+    "140120261207592588",
+    "140120261207592611",
+    "140120261207592530"
   ],
   "events": [
     {
@@ -9062,6 +9073,147 @@
           "吸収規模80億円未満"
         ]
       }
+    },
+    {
+      "id": "split-3371-2026-12-07",
+      "type": "split",
+      "code": "3371",
+      "name": "ソフトクリエイトホールディングス",
+      "market": "プライム",
+      "margin": "貸借",
+      "announced_at": "2026-12-07T15:30:00+09:00",
+      "detail": {
+        "ratio": null,
+        "record_date": "2026-12-31",
+        "record_date_raw": "基準日2026年12月31日",
+        "rights_final_date": "2026-12-28",
+        "rights_final_date_raw": null,
+        "rights_final_source": "record_date_t_plus_2",
+        "rights_final_calculation_basis": "record_date_t_plus_2",
+        "rights_final_confirmed": false,
+        "rights_final_status": "provisional",
+        "rights_date_conflict": false,
+        "ex_right_date": "2026-12-29",
+        "effective_date": "2027-01-01",
+        "effective_date_raw": "効力発生日 2027年1月1日（金曜日）予定 （3）資本金の額の変更 今回の株式分割に際して、当社の資本金の額に変更はありません。 1 （4）新株予約権行使価格の調整 今回の株式分割に伴い、2027年1月1日の効力発生日と同時に新株予約権の1株当たりの行使価 格を次のとおり調整いたします。 調整前行使価格 調整後行使価格 第8回新株予約権 1,195円 59",
+        "eligible_notified": true
+      },
+      "schedule": [
+        {
+          "date": "2026-12-28",
+          "label": "rights_final+0_after_close",
+          "sent": false,
+          "not_before_jst": "19:00"
+        },
+        {
+          "date": "2026-12-29",
+          "label": "rights_final+1_noon",
+          "sent": false,
+          "not_before_jst": "12:00",
+          "action_cutoff_jst": "15:30"
+        },
+        {
+          "date": "2027-01-06",
+          "label": "rights_final+5_preopen",
+          "sent": false,
+          "not_before_jst": "08:00",
+          "action_cutoff_jst": "09:00"
+        }
+      ],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589707.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261201589707.pdf",
+      "source_title": "株式分割及び株式分割に伴う定款の一部変更並びに株主優待制度の一部変更（拡充）に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261201589707",
+          "relation": "source",
+          "title": "株式分割及び株式分割に伴う定款の一部変更並びに株主優待制度の一部変更（拡充）に関するお知らせ",
+          "announced_at": "2026-12-07T15:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589707.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "id": "po-9621-2026-12-07",
+      "type": "po",
+      "code": "9621",
+      "name": "建設技術研究所",
+      "market": "プライム",
+      "margin": "貸借",
+      "announced_at": "2026-12-07T15:30:00+09:00",
+      "detail": {
+        "parser_version": 4,
+        "po_kind": "secondary",
+        "source_stage": "announcement",
+        "size_oku": 49.021875,
+        "size_oku_min": null,
+        "size_oku_max": null,
+        "size_status": "estimated",
+        "size_basis": "発表日終値×（公募株数＋売出株数＋OA株数）",
+        "share_count": null,
+        "oa_share_count": null,
+        "price_min_yen": null,
+        "price_max_yen": null,
+        "public_offering_shares": null,
+        "secondary_sale_shares": 1452500,
+        "oa_shares": 0,
+        "total_offered_shares": 1452500,
+        "share_breakdown_complete": true,
+        "oa_marker_present": false,
+        "issue_price_yen": null,
+        "sale_price_yen": null,
+        "offer_price_yen": null,
+        "dilution_pct": null,
+        "dilution_status": "unavailable",
+        "pricing_date": "2026-12-15",
+        "pricing_date_end": "2026-12-17",
+        "pricing_date_raw": "2026年12月15日（火）から2026年12月17日（木）までの間のいずれかの日（以下「売出価格等決定日",
+        "pricing_date_confirmed": false,
+        "pricing_date_status": "provisional",
+        "settlement_date": "2026-12-22",
+        "settlement_date_end": null,
+        "settlement_date_raw": "受渡期日売出価格等決定日の3営業日後の日",
+        "settlement_estimated": true,
+        "settlement_date_status": "estimated",
+        "parse_warnings": [],
+        "missing_fields": [
+          "dilution_pct"
+        ],
+        "notification_tracking_started": true,
+        "reference_close_yen": 3375.0,
+        "reference_close_date": "2026-12-07",
+        "reference_close_source": "Yahoo Finance chart (raw close)",
+        "reference_close_kind": "announcement_close",
+        "estimated_size_yen": 4902187500,
+        "estimated_size_oku": 49.021875,
+        "effective_size_yen": 4902187500,
+        "calculation_missing_fields": []
+      },
+      "schedule": [],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592508.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592508.pdf",
+      "source_title": "株式の売出しに関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261207592508",
+          "relation": "source",
+          "title": "株式の売出しに関するお知らせ",
+          "announced_at": "2026-12-07T15:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592508.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "excluded",
+        "reasons": [
+          "吸収規模80億円未満"
+        ]
+      }
     }
   ],
   "source_health": {
@@ -9069,7 +9221,7 @@
       "last_checked_date": "2026-12-07",
       "last_success_date": "2026-12-07",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-07T15:39:23.921515+09:00",
+      "last_success_at": "2026-12-07T15:50:24.619169+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9180,20 +9332,20 @@
           "last_success_at": "2026-12-04T22:23:49.486004+09:00"
         },
         "2026-12-04": {
-          "checked_at": "2026-12-07T15:39:22.962869+09:00",
+          "checked_at": "2026-12-07T15:50:23.669277+09:00",
           "count": 208,
           "status": "success",
-          "last_success_at": "2026-12-07T15:39:22.962869+09:00"
+          "last_success_at": "2026-12-07T15:50:23.669277+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-07T15:39:23.921336+09:00",
-          "count": 52,
+          "checked_at": "2026-12-07T15:50:24.618883+09:00",
+          "count": 105,
           "status": "success",
-          "last_success_at": "2026-12-07T15:39:23.921336+09:00"
+          "last_success_at": "2026-12-07T15:50:24.618883+09:00"
         }
       },
-      "last_checked_at": "2026-12-07T15:39:23.921336+09:00",
-      "last_complete_poll_at": "2026-12-07T15:39:23.921520+09:00"
+      "last_checked_at": "2026-12-07T15:50:24.618883+09:00",
+      "last_complete_poll_at": "2026-12-07T15:50:24.619178+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-07",
@@ -9208,8 +9360,8 @@
       "last_success_at": "2026-12-07T11:02:12.067038+09:00"
     },
     "yahoo_price": {
-      "last_success_date": "2026-12-04",
-      "last_success_at": "2026-12-04T15:43:12.233848+09:00"
+      "last_success_date": "2026-12-07",
+      "last_success_at": "2026-12-07T15:50:25.376363+09:00"
     },
     "traders_split": {
       "last_success_date": "2026-12-07",
@@ -9510,11 +9662,11 @@
       "last_success_at": "2026-12-07T11:02:12.615540+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-07T15:39:19.567890+09:00",
-      "last_finished_at": "2026-12-07T15:39:23.932596+09:00",
+      "last_started_at": "2026-12-07T15:50:20.303907+09:00",
+      "last_finished_at": "2026-12-07T15:50:25.499282+09:00",
       "status": "success",
-      "run_id": "47765448261",
-      "last_success_at": "2026-12-07T15:39:23.932596+09:00"
+      "run_id": "47766916328",
+      "last_success_at": "2026-12-07T15:50:25.499282+09:00"
     }
   },
   "notification_log": [
