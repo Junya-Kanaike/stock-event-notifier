@@ -3082,7 +3082,11 @@
     "140120261207592708",
     "140120261207592714",
     "140120261203591266",
-    "140120261207592740"
+    "140120261207592740",
+    "140120261207592767",
+    "140120261207592388",
+    "140120261207592395",
+    "140120261207592738"
   ],
   "events": [
     {
@@ -8450,11 +8454,11 @@
         "parser_version": 4,
         "po_kind": "secondary",
         "source_stage": "announcement",
-        "size_oku": 55.253432,
+        "size_oku": 51.666504,
         "size_oku_min": null,
         "size_oku_max": null,
-        "size_status": "estimated",
-        "size_basis": "発表日終値×（公募株数＋売出株数＋OA株数）",
+        "size_status": "confirmed",
+        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
         "share_count": null,
         "oa_share_count": null,
         "price_min_yen": null,
@@ -8465,21 +8469,21 @@
         "total_offered_shares": 2456800,
         "share_breakdown_complete": true,
         "oa_marker_present": true,
-        "issue_price_yen": null,
-        "sale_price_yen": null,
-        "offer_price_yen": null,
+        "issue_price_yen": 2103.0,
+        "sale_price_yen": 2103.0,
+        "offer_price_yen": 2103.0,
         "dilution_pct": null,
         "dilution_status": "unavailable",
         "pricing_date": "2026-12-07",
-        "pricing_date_end": "2026-12-10",
+        "pricing_date_end": "2026-12-07",
         "pricing_date_raw": "2026年12月7日（月）から2026年12月10日（木）までの間のいずれかの日（以下、「売出価格等決定日",
-        "pricing_date_confirmed": false,
-        "pricing_date_status": "provisional",
+        "pricing_date_confirmed": true,
+        "pricing_date_status": "confirmed",
         "settlement_date": "2026-12-14",
         "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日の翌営業日から10億円及び625,000株をそれぞれ上限とする自己株式取得の実施を決定いたしました",
-        "settlement_estimated": true,
-        "settlement_date_status": "estimated",
+        "settlement_date_raw": "受渡期日2026年12月14日（月）（注）引受人は、引受価額で買取引受けを行い、売出価格で売出しを行います",
+        "settlement_estimated": false,
+        "settlement_date_status": "confirmed",
         "parse_warnings": [],
         "missing_fields": [
           "dilution_pct"
@@ -8491,12 +8495,16 @@
         "reference_close_kind": "announcement_close",
         "estimated_size_yen": 5525343200,
         "estimated_size_oku": 55.253432,
-        "effective_size_yen": 5525343200,
-        "calculation_missing_fields": []
+        "effective_size_yen": 5166650400,
+        "calculation_missing_fields": [],
+        "latest_source_stage": "pricing",
+        "po_threshold_ever_met": false,
+        "confirmed_size_yen": 5166650400,
+        "confirmed_size_oku": 51.666504
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261126587148.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261126587148.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592388.pdf",
       "source_title": "株式の売出しに関するお知らせ",
       "related_disclosures": [
         {
@@ -8505,6 +8513,14 @@
           "title": "株式の売出しに関するお知らせ",
           "announced_at": "2026-11-27T15:30:00+09:00",
           "pdf_url": "https://www.release.tdnet.info/inbs/140120261126587148.pdf",
+          "market": "東証"
+        },
+        {
+          "id": "140120261207592388",
+          "relation": "pricing",
+          "title": "売出価格等の決定に関するお知らせ",
+          "announced_at": "2026-12-07T17:00:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592388.pdf",
           "market": "東証"
         }
       ],
@@ -8525,13 +8541,13 @@
       "announced_at": "2026-11-27T15:30:00+09:00",
       "detail": {
         "parser_version": 4,
-        "po_kind": "secondary",
+        "po_kind": "both",
         "source_stage": "announcement",
-        "size_oku": 76.6182,
+        "size_oku": 66.9786,
         "size_oku_min": null,
         "size_oku_max": null,
-        "size_status": "estimated",
-        "size_basis": "発表日終値×（公募株数＋売出株数＋OA株数）",
+        "size_status": "confirmed",
+        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
         "share_count": null,
         "oa_share_count": null,
         "price_min_yen": null,
@@ -8542,21 +8558,21 @@
         "total_offered_shares": 1662000,
         "share_breakdown_complete": true,
         "oa_marker_present": false,
-        "issue_price_yen": null,
-        "sale_price_yen": null,
-        "offer_price_yen": null,
+        "issue_price_yen": 4030.0,
+        "sale_price_yen": 4030.0,
+        "offer_price_yen": 4030.0,
         "dilution_pct": null,
         "dilution_status": "unavailable",
         "pricing_date": "2026-12-07",
-        "pricing_date_end": "2026-12-10",
+        "pricing_date_end": "2026-12-07",
         "pricing_date_raw": "2026年12月7日（月）から2026年12月10日（木）までの間のいずれかの日（以下、「売出価格等決定日",
-        "pricing_date_confirmed": false,
-        "pricing_date_status": "provisional",
-        "settlement_date": "2026-12-14",
+        "pricing_date_confirmed": true,
+        "pricing_date_status": "confirmed",
+        "settlement_date": "2026-12-10",
         "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日売出価格等決定日の3営業日後の日（7）申込証拠金1株につき売出価格と同一の金額とする",
-        "settlement_estimated": true,
-        "settlement_date_status": "estimated",
+        "settlement_date_raw": "受渡期日2026年12月10日（木）（注）引受人は、引受価額で買取引受けを行い、売出価格で売出しを行います",
+        "settlement_estimated": false,
+        "settlement_date_status": "confirmed",
         "parse_warnings": [],
         "missing_fields": [
           "dilution_pct"
@@ -8568,12 +8584,16 @@
         "reference_close_kind": "announcement_close",
         "estimated_size_yen": 7661820000,
         "estimated_size_oku": 76.6182,
-        "effective_size_yen": 7661820000,
-        "calculation_missing_fields": []
+        "effective_size_yen": 6697860000,
+        "calculation_missing_fields": [],
+        "latest_source_stage": "pricing",
+        "po_threshold_ever_met": false,
+        "confirmed_size_yen": 6697860000,
+        "confirmed_size_oku": 66.9786
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587795.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261127587795.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592767.pdf",
       "source_title": "株式の売出しに関するお知らせ",
       "related_disclosures": [
         {
@@ -8582,6 +8602,14 @@
           "title": "株式の売出しに関するお知らせ",
           "announced_at": "2026-11-27T15:30:00+09:00",
           "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587795.pdf",
+          "market": "東証"
+        },
+        {
+          "id": "140120261207592767",
+          "relation": "pricing",
+          "title": "売出価格等の決定に関するお知らせ",
+          "announced_at": "2026-12-07T16:45:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592767.pdf",
           "market": "東証"
         }
       ],
@@ -9272,7 +9300,7 @@
       "last_checked_date": "2026-12-07",
       "last_success_date": "2026-12-07",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-07T16:55:25.542979+09:00",
+      "last_success_at": "2026-12-07T17:06:46.781876+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9383,20 +9411,20 @@
           "last_success_at": "2026-12-04T22:23:49.486004+09:00"
         },
         "2026-12-04": {
-          "checked_at": "2026-12-07T16:55:24.687727+09:00",
+          "checked_at": "2026-12-07T17:06:42.806730+09:00",
           "count": 208,
           "status": "success",
-          "last_success_at": "2026-12-07T16:55:24.687727+09:00"
+          "last_success_at": "2026-12-07T17:06:42.806730+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-07T16:55:25.542706+09:00",
-          "count": 133,
+          "checked_at": "2026-12-07T17:06:46.781609+09:00",
+          "count": 143,
           "status": "success",
-          "last_success_at": "2026-12-07T16:55:25.542706+09:00"
+          "last_success_at": "2026-12-07T17:06:46.781609+09:00"
         }
       },
-      "last_checked_at": "2026-12-07T16:55:25.542706+09:00",
-      "last_complete_poll_at": "2026-12-07T16:55:25.542987+09:00"
+      "last_checked_at": "2026-12-07T17:06:46.781609+09:00",
+      "last_complete_poll_at": "2026-12-07T17:06:46.781900+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-07",
@@ -9416,7 +9444,7 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:11.193080+09:00"
+      "last_success_at": "2026-12-07T17:05:55.616701+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-07",
@@ -9713,11 +9741,11 @@
       "last_success_at": "2026-12-07T11:02:12.615540+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-07T16:55:21.302455+09:00",
-      "last_finished_at": "2026-12-07T16:55:25.577428+09:00",
+      "last_started_at": "2026-12-07T17:05:53.440255+09:00",
+      "last_finished_at": "2026-12-07T17:06:47.394575+09:00",
       "status": "success",
-      "run_id": "47775742265",
-      "last_success_at": "2026-12-07T16:55:25.577428+09:00"
+      "run_id": "47777225711",
+      "last_success_at": "2026-12-07T17:06:47.394575+09:00"
     }
   },
   "notification_log": [
