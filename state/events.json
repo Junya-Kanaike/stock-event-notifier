@@ -7724,8 +7724,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8917,6 +8917,7 @@
           "market": "東証"
         }
       ],
+      "jpx_source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html",
       "eligibility": {
         "status": "eligible",
         "reasons": []
@@ -9498,16 +9499,16 @@
       "last_complete_poll_at": "2026-12-08T05:12:18.940070+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:08.090672+09:00"
+      "last_success_date": "2026-12-08",
+      "last_success_at": "2026-12-08T05:41:19.055198+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:08.958443+09:00"
+      "last_success_date": "2026-12-08",
+      "last_success_at": "2026-12-08T05:41:19.881045+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:12.067038+09:00"
+      "last_success_date": "2026-12-08",
+      "last_success_at": "2026-12-08T05:41:22.297928+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-07",
@@ -9515,15 +9516,15 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-08",
-      "last_success_at": "2026-12-08T05:12:14.250826+09:00"
+      "last_success_at": "2026-12-08T05:41:21.691487+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:12.380192+09:00"
+      "last_success_date": "2026-12-08",
+      "last_success_at": "2026-12-08T05:41:22.598624+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-07",
-      "last_success_at": "2026-12-07T11:02:12.614629+09:00"
+      "last_success_date": "2026-12-08",
+      "last_success_at": "2026-12-08T05:41:22.958162+09:00"
     }
   },
   "schema_version": 2,
@@ -9806,11 +9807,11 @@
       "last_success_at": "2026-12-07T21:47:30.466870+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-07T11:02:07.298394+09:00",
-      "last_finished_at": "2026-12-07T11:02:12.615540+09:00",
+      "last_started_at": "2026-12-08T05:41:18.065172+09:00",
+      "last_finished_at": "2026-12-08T05:41:22.969019+09:00",
       "status": "success",
-      "run_id": "47732822498",
-      "last_success_at": "2026-12-07T11:02:12.615540+09:00"
+      "run_id": "47914214906",
+      "last_success_at": "2026-12-08T05:41:22.969019+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-08T05:12:12.349205+09:00",
