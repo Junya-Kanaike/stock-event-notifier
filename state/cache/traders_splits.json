@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-07T20:41:21.691487+00:00",
+  "fetched_at": "2026-12-08T02:47:32.655244+00:00",
   "data": {
     "9706": [
       {
@@ -88,6 +88,16 @@
         "name": "ＮＦ高配７０",
         "rights_final_date": "2027-01-27",
         "ratio": "200",
+        "effective_date": "2027-02-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "1950": [
+      {
+        "code": "1950",
+        "name": "日本電設",
+        "rights_final_date": "2027-01-27",
+        "ratio": "3",
         "effective_date": "2027-02-01",
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }
@@ -196,6 +206,16 @@
       {
         "code": "3864",
         "name": "三菱紙",
+        "rights_final_date": "2026-12-28",
+        "ratio": "2",
+        "effective_date": "2027-01-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "3371": [
+      {
+        "code": "3371",
+        "name": "ソフトクリエＨＤ",
         "rights_final_date": "2026-12-28",
         "ratio": "2",
         "effective_date": "2027-01-01",

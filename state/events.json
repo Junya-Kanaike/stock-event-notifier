@@ -9191,20 +9191,23 @@
       "margin": "貸借",
       "announced_at": "2026-12-07T15:30:00+09:00",
       "detail": {
-        "ratio": null,
+        "ratio": "2",
         "record_date": "2026-12-31",
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "record_date_t_plus_2",
-        "rights_final_calculation_basis": "record_date_t_plus_2",
-        "rights_final_confirmed": false,
-        "rights_final_status": "provisional",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_confirmed": true,
+        "rights_final_status": "confirmed",
         "rights_date_conflict": false,
         "ex_right_date": "2026-12-29",
         "effective_date": "2027-01-01",
         "effective_date_raw": "効力発生日 2027年1月1日（金曜日）予定 （3）資本金の額の変更 今回の株式分割に際して、当社の資本金の額に変更はありません。 1 （4）新株予約権行使価格の調整 今回の株式分割に伴い、2027年1月1日の効力発生日と同時に新株予約権の1株当たりの行使価 格を次のとおり調整いたします。 調整前行使価格 調整後行使価格 第8回新株予約権 1,195円 59",
-        "eligible_notified": true
+        "eligible_notified": true,
+        "traders_rights_final_date": "2026-12-28",
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "ratio_source": "traders_web"
       },
       "schedule": [
         {
@@ -9337,15 +9340,17 @@
         "record_date_raw": "基準日2027年1月31日",
         "rights_final_date": "2027-01-27",
         "rights_final_date_raw": null,
-        "rights_final_source": "record_date_t_plus_2",
-        "rights_final_calculation_basis": "record_date_t_plus_2",
-        "rights_final_confirmed": false,
-        "rights_final_status": "provisional",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_confirmed": true,
+        "rights_final_status": "confirmed",
         "rights_date_conflict": false,
         "ex_right_date": "2027-01-28",
         "effective_date": "2027-02-01",
         "effective_date_raw": "効力発生日 2027年2月1日（月） （3）その他 今回の株式分割に際して、資本金の額の変更はありません。 1 / 3 2.株式分割に伴う定款の一部変更 （1）定款変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づき、2027年2月1日をもって、当社定款の一 部を変更いたします。 （2）定款変更の内容 変更内容は以下のとおりです。 （下線は",
-        "eligible_notified": true
+        "eligible_notified": true,
+        "traders_rights_final_date": "2027-01-27",
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
       },
       "schedule": [
         {
@@ -9393,7 +9398,7 @@
       "last_checked_date": "2026-12-08",
       "last_success_date": "2026-12-08",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-08T11:36:42.608372+09:00",
+      "last_success_at": "2026-12-08T11:47:36.517445+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9510,20 +9515,20 @@
           "last_success_at": "2026-12-07T19:58:38.097174+09:00"
         },
         "2026-12-07": {
-          "checked_at": "2026-12-08T11:36:41.735349+09:00",
+          "checked_at": "2026-12-08T11:47:35.393353+09:00",
           "count": 156,
           "status": "success",
-          "last_success_at": "2026-12-08T11:36:41.735349+09:00"
+          "last_success_at": "2026-12-08T11:47:35.393353+09:00"
         },
         "2026-12-08": {
-          "checked_at": "2026-12-08T11:36:42.608195+09:00",
+          "checked_at": "2026-12-08T11:47:36.517269+09:00",
           "count": 26,
           "status": "success",
-          "last_success_at": "2026-12-08T11:36:42.608195+09:00"
+          "last_success_at": "2026-12-08T11:47:36.517269+09:00"
         }
       },
-      "last_checked_at": "2026-12-08T11:36:42.608195+09:00",
-      "last_complete_poll_at": "2026-12-08T11:36:42.608378+09:00"
+      "last_checked_at": "2026-12-08T11:47:36.517269+09:00",
+      "last_complete_poll_at": "2026-12-08T11:47:36.517450+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-08",
@@ -9543,7 +9548,7 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-08",
-      "last_success_at": "2026-12-08T05:41:21.691487+09:00"
+      "last_success_at": "2026-12-08T11:47:32.655244+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-08",
@@ -9841,11 +9846,11 @@
       "last_success_at": "2026-12-08T05:41:22.969019+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-08T11:36:38.032089+09:00",
-      "last_finished_at": "2026-12-08T11:36:42.620274+09:00",
+      "last_started_at": "2026-12-08T11:47:30.642396+09:00",
+      "last_finished_at": "2026-12-08T11:47:36.532506+09:00",
       "status": "success",
-      "run_id": "47972187913",
-      "last_success_at": "2026-12-08T11:36:42.620274+09:00"
+      "run_id": "47973605630",
+      "last_success_at": "2026-12-08T11:47:36.532506+09:00"
     }
   },
   "notification_log": [
