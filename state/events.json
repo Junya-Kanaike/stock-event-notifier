@@ -5769,140 +5769,6 @@
       }
     },
     {
-      "id": "po-5840-2026-11-09",
-      "type": "po",
-      "code": "5840",
-      "name": "日本総険",
-      "market": "PRO Market",
-      "margin": "対象外",
-      "announced_at": "2026-11-09T16:15:00+09:00",
-      "detail": {
-        "parser_version": 4,
-        "po_kind": "both",
-        "source_stage": "announcement",
-        "size_oku": 0.330011,
-        "size_oku_min": null,
-        "size_oku_max": null,
-        "size_status": "confirmed",
-        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
-        "share_count": null,
-        "oa_share_count": null,
-        "price_min_yen": null,
-        "price_max_yen": null,
-        "public_offering_shares": 1,
-        "secondary_sale_shares": 60000,
-        "oa_shares": 1,
-        "total_offered_shares": 60002,
-        "share_breakdown_complete": true,
-        "oa_marker_present": true,
-        "issue_price_yen": 550.0,
-        "sale_price_yen": 550.0,
-        "offer_price_yen": 550.0,
-        "dilution_pct": null,
-        "dilution_status": "unavailable",
-        "pricing_date": "2026-12-04",
-        "pricing_date_end": "2026-12-04",
-        "pricing_date_raw": "価格決定日2026年12月4日（金曜日）（発行価格及び売出価格は、募集株式の払込金額以上の価格で、仮条件における需要状況等を勘案した上で決定する。）（4）募集・売出期間2026年12月7日（月曜日）から2026年12月10日（木曜日）まで（5）払込期日2026年12月11日（金曜日）（※）上記のオーバーアロットメントによる株式売出しは、公募による募集株式発行",
-        "pricing_date_confirmed": true,
-        "pricing_date_status": "confirmed",
-        "settlement_date": "2026-12-14",
-        "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日2026年12月14日（月曜日）2.ロックアップについて（1）TOKYOPROMarketにおける当社普通株式の取引（気配表記も含む",
-        "settlement_estimated": false,
-        "settlement_date_status": "confirmed",
-        "parse_warnings": [
-          "⚠️ Yahoo終値取得失敗 (RuntimeError)"
-        ],
-        "missing_fields": [
-          "dilution_pct"
-        ],
-        "notification_tracking_started": true,
-        "effective_size_yen": 33001100,
-        "po_threshold_ever_met": false,
-        "calculation_missing_fields": [],
-        "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261109568784.pdf",
-        "calculation_recovery_attempt_date": "2026-11-10",
-        "latest_source_stage": "pricing",
-        "reference_close_yen": 505.0,
-        "reference_close_date": "2026-11-09",
-        "reference_close_source": "Yahoo Finance chart (raw close)",
-        "reference_close_kind": "announcement_close",
-        "estimated_size_yen": 95950000,
-        "estimated_size_oku": 0.9595,
-        "confirmed_size_yen": 33001100,
-        "confirmed_size_oku": 0.330011
-      },
-      "schedule": [],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261109568784.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261204591988.pdf",
-      "source_title": "募集株式発行及び株式売出しに関する取締役会決議のお知らせ",
-      "related_disclosures": [
-        {
-          "id": "140120261109568784",
-          "relation": "source",
-          "title": "募集株式発行及び株式売出しに関する取締役会決議のお知らせ",
-          "announced_at": "2026-11-09T16:15:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261109568784.pdf",
-          "market": "東証"
-        },
-        {
-          "id": "140120261112576184",
-          "relation": "correction",
-          "title": "（訂正）「募集株式発行及び株式売出しに関する取締役会決議のお知らせ」の一部訂正について",
-          "announced_at": "2026-11-12T15:30:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261112576184.pdf",
-          "market": "東証"
-        },
-        {
-          "id": "140120261204591988",
-          "relation": "pricing",
-          "title": "発行価格及び売出価格の決定並びにオーバーアロットメントによる売出しの売出株式数決定のお知らせ",
-          "announced_at": "2026-12-04T16:00:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591988.pdf",
-          "market": "東証"
-        }
-      ],
-      "eligibility": {
-        "status": "excluded",
-        "reasons": [
-          "PRO Market"
-        ]
-      }
-    },
-    {
-      "id": "cb-4572-2026-11-09",
-      "type": "cb",
-      "code": "4572",
-      "name": "カルナバイオサイエンス",
-      "market": "グロース",
-      "margin": "信用",
-      "announced_at": "2026-11-09T16:45:00+09:00",
-      "detail": {
-        "amount": null,
-        "canceled": false
-      },
-      "schedule": [],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261105566382.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261105566382.pdf",
-      "source_title": "新株予約権付社債発行プログラム設定契約に基づく第三者割当による第６回無担保転換社債型新株予約権付社債の発行に関するお知らせ",
-      "related_disclosures": [
-        {
-          "id": "140120261105566382",
-          "relation": "source",
-          "title": "新株予約権付社債発行プログラム設定契約に基づく第三者割当による第６回無担保転換社債型新株予約権付社債の発行に関するお知らせ",
-          "announced_at": "2026-11-09T16:45:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261105566382.pdf",
-          "market": "東証"
-        }
-      ],
-      "eligibility": {
-        "status": "excluded",
-        "reasons": [
-          "貸借対象外"
-        ]
-      }
-    },
-    {
       "id": "bunbai-7444-2026-11-10",
       "type": "bunbai",
       "code": "7444",
@@ -7763,8 +7629,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9796,32 +9662,32 @@
       "last_complete_poll_at": "2026-12-09T19:56:04.787328+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:06.374153+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:25.567497+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:07.291330+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:26.605608+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:09.349104+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:28.798333+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-08",
       "last_success_at": "2026-12-08T16:26:02.581761+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:08.820115+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:27.816214+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:09.635467+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:29.762500+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-09",
-      "last_success_at": "2026-12-09T14:00:09.936743+09:00"
+      "last_success_date": "2026-12-10",
+      "last_success_at": "2026-12-10T05:41:30.150231+09:00"
     }
   },
   "schema_version": 2,
@@ -10106,11 +9972,11 @@
       "last_success_at": "2026-12-10T01:00:07.674494+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-09T14:00:05.540673+09:00",
-      "last_finished_at": "2026-12-09T14:00:09.937675+09:00",
+      "last_started_at": "2026-12-10T05:41:24.606242+09:00",
+      "last_finished_at": "2026-12-10T05:41:30.151411+09:00",
       "status": "success",
-      "run_id": "48232610898",
-      "last_success_at": "2026-12-09T14:00:09.937675+09:00"
+      "run_id": "48400471996",
+      "last_success_at": "2026-12-10T05:41:30.151411+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-09T19:55:40.596578+09:00",
