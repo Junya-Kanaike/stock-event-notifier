@@ -3107,7 +3107,16 @@
     "140120261207592865",
     "140120261209593669",
     "140120261209593563",
-    "140120261207592735"
+    "140120261207592735",
+    "140120261020553316",
+    "140120261208592966",
+    "140120261208593158",
+    "140120261208593519",
+    "140120261209592899",
+    "140120261209593546",
+    "140120261209593612",
+    "140120261209593810",
+    "140120261209593813"
   ],
   "events": [
     {
@@ -9584,6 +9593,61 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "id": "bunbai-7064-2026-12-09",
+      "type": "bunbai",
+      "code": "7064",
+      "name": "ハウテレビジョン",
+      "market": "スタンダード",
+      "margin": "信用",
+      "announced_at": "2026-12-09T15:30:00+09:00",
+      "detail": {
+        "execution_date": "2026-12-17",
+        "execution_date_raw": "分売予定期間 2026年12月17日(木)～2026年12月18日(金) 3. 分売値段 分売実施日前日の終値もしくは最終気配値を基準として決定する予 定です。 4. 買付申込数量の限度 買付顧客1人につき4,500株(売買単位:100株) 5. 実施取引所 東京証券取引所 6. 実施の目的 当社株式の流動性向上および分布状況改善を目的とするものです。 なお",
+        "execution_date_confirmed": false,
+        "notification_tracking_started": true,
+        "eligible_notified": true
+      },
+      "schedule": [
+        {
+          "date": "2026-12-16",
+          "label": "execution-1bd",
+          "sent": false,
+          "not_before_jst": "06:00"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "execution_day",
+          "sent": false,
+          "not_before_jst": "06:00",
+          "action_cutoff_jst": "09:00"
+        },
+        {
+          "date": "2026-12-24",
+          "label": "execution+5bd",
+          "sent": false,
+          "not_before_jst": "06:00",
+          "action_cutoff_jst": "09:00"
+        }
+      ],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261020553316.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261020553316.pdf",
+      "source_title": "株式の立会外分売に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261020553316",
+          "relation": "source",
+          "title": "株式の立会外分売に関するお知らせ",
+          "announced_at": "2026-12-09T15:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261020553316.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "source_health": {
@@ -9591,7 +9655,7 @@
       "last_checked_date": "2026-12-09",
       "last_success_date": "2026-12-09",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-09T15:36:08.453259+09:00",
+      "last_success_at": "2026-12-09T15:46:55.303874+09:00",
       "by_date": {
         "2026-11-09": {
           "checked_at": "2026-11-10T19:55:19.478284+09:00",
@@ -9714,20 +9778,20 @@
           "last_success_at": "2026-12-08T19:57:42.613330+09:00"
         },
         "2026-12-08": {
-          "checked_at": "2026-12-09T15:36:07.424046+09:00",
+          "checked_at": "2026-12-09T15:46:54.563332+09:00",
           "count": 163,
           "status": "success",
-          "last_success_at": "2026-12-09T15:36:07.424046+09:00"
+          "last_success_at": "2026-12-09T15:46:54.563332+09:00"
         },
         "2026-12-09": {
-          "checked_at": "2026-12-09T15:36:08.453070+09:00",
-          "count": 32,
+          "checked_at": "2026-12-09T15:46:55.303676+09:00",
+          "count": 75,
           "status": "success",
-          "last_success_at": "2026-12-09T15:36:08.453070+09:00"
+          "last_success_at": "2026-12-09T15:46:55.303676+09:00"
         }
       },
-      "last_checked_at": "2026-12-09T15:36:08.453070+09:00",
-      "last_complete_poll_at": "2026-12-09T15:36:08.453266+09:00"
+      "last_checked_at": "2026-12-09T15:46:55.303676+09:00",
+      "last_complete_poll_at": "2026-12-09T15:46:55.303880+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-09",
@@ -9937,7 +10001,7 @@
       "failure": 0
     },
     "2026-12-09": {
-      "success": 2,
+      "success": 3,
       "failure": 0
     }
   },
@@ -10046,11 +10110,11 @@
       "last_success_at": "2026-12-09T14:00:09.937675+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-09T15:36:04.111436+09:00",
-      "last_finished_at": "2026-12-09T15:36:08.470467+09:00",
+      "last_started_at": "2026-12-09T15:46:51.926340+09:00",
+      "last_finished_at": "2026-12-09T15:46:55.808707+09:00",
       "status": "success",
-      "run_id": "48244994964",
-      "last_success_at": "2026-12-09T15:36:08.470467+09:00"
+      "run_id": "48246425067",
+      "last_success_at": "2026-12-09T15:46:55.808707+09:00"
     }
   },
   "notification_log": [
