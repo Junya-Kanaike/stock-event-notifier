@@ -4311,46 +4311,6 @@
       }
     },
     {
-      "id": "ipo-660A-2026-11-10",
-      "type": "ipo",
-      "code": "660A",
-      "name": "ＲＥＣＥＰＴＩＯＮＩＳＴ",
-      "market": "グロース",
-      "margin": "信用",
-      "announced_at": "2026-10-07T09:04:39.319183+09:00",
-      "detail": {
-        "listing_date": "2026-11-10",
-        "eligible_notified": true
-      },
-      "schedule": [
-        {
-          "date": "2026-11-09",
-          "label": "listing-1bd",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "notification_id": "0267172941cd846f4e1f0fea40bd62542c733aaa6d64a6c0193250ea5a3be05d",
-          "sent_at": "2026-11-09T06:01:10.221875+09:00",
-          "sent_by": "42523006958",
-          "reference_only": false
-        },
-        {
-          "date": "2026-11-10",
-          "label": "listing_day",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "notification_id": "a906aa0248cce166e40c7aa54eb7f0ade96ba10506296feddf600cdc74d59e3a",
-          "sent_at": "2026-11-10T06:00:24.455499+09:00",
-          "sent_by": "42698289831",
-          "reference_only": false
-        }
-      ],
-      "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
-      "eligibility": {
-        "status": "eligible",
-        "reasons": []
-      }
-    },
-    {
       "id": "po-6407-2026-10-07",
       "type": "po",
       "code": "6407",
@@ -5930,95 +5890,6 @@
       "eligibility": {
         "status": "eligible",
         "reasons": []
-      }
-    },
-    {
-      "id": "po-9639-2026-11-10",
-      "type": "po",
-      "code": "9639",
-      "name": "三協フロンテア",
-      "market": "スタンダード",
-      "margin": "信用",
-      "announced_at": "2026-11-10T16:30:00+09:00",
-      "detail": {
-        "parser_version": 4,
-        "po_kind": "both",
-        "source_stage": "announcement",
-        "size_oku": 3.279,
-        "size_oku_min": null,
-        "size_oku_max": null,
-        "size_status": "confirmed",
-        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
-        "share_count": null,
-        "oa_share_count": null,
-        "price_min_yen": null,
-        "price_max_yen": null,
-        "public_offering_shares": null,
-        "secondary_sale_shares": 75000,
-        "oa_shares": 75000,
-        "total_offered_shares": 150000,
-        "share_breakdown_complete": true,
-        "oa_marker_present": true,
-        "issue_price_yen": 2186.0,
-        "sale_price_yen": 2186.0,
-        "offer_price_yen": 2186.0,
-        "dilution_pct": null,
-        "dilution_status": "unavailable",
-        "pricing_date": "2026-11-18",
-        "pricing_date_end": "2026-11-18",
-        "pricing_date_raw": null,
-        "pricing_date_confirmed": true,
-        "pricing_date_status": "confirmed",
-        "settlement_date": "2026-11-26",
-        "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日2026年11月26日(木)ご注意:この文書は、いかなる証券についての投資募集行為の一部をなすものでもありません",
-        "settlement_estimated": false,
-        "settlement_date_status": "confirmed",
-        "parse_warnings": [],
-        "missing_fields": [
-          "dilution_pct"
-        ],
-        "notification_tracking_started": true,
-        "reference_close_yen": 2319.0,
-        "reference_close_date": "2026-11-10",
-        "reference_close_source": "Yahoo Finance chart (raw close)",
-        "reference_close_kind": "announcement_close",
-        "estimated_size_yen": 347850000,
-        "estimated_size_oku": 3.4785,
-        "effective_size_yen": 327900000,
-        "calculation_missing_fields": [],
-        "latest_source_stage": "pricing",
-        "po_threshold_ever_met": false,
-        "confirmed_size_yen": 327900000,
-        "confirmed_size_oku": 3.279
-      },
-      "schedule": [],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261110571659.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261118582849.pdf",
-      "source_title": "自己株式の処分及び株式売出し並びに親会社及びその他の関係会社の異動に関するお知らせ",
-      "related_disclosures": [
-        {
-          "id": "140120261110571659",
-          "relation": "source",
-          "title": "自己株式の処分及び株式売出し並びに親会社及びその他の関係会社の異動に関するお知らせ",
-          "announced_at": "2026-11-10T16:30:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261110571659.pdf",
-          "market": "東証"
-        },
-        {
-          "id": "140120261118582849",
-          "relation": "pricing",
-          "title": "処分価格及び売出価格等の決定に関するお知らせ",
-          "announced_at": "2026-11-18T17:30:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261118582849.pdf",
-          "market": "東証"
-        }
-      ],
-      "eligibility": {
-        "status": "excluded",
-        "reasons": [
-          "吸収規模80億円未満"
-        ]
       }
     },
     {
@@ -7647,8 +7518,8 @@
         "record_date_raw": "基準日2026年12月13日",
         "rights_final_date": "2026-12-09",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9692,32 +9563,32 @@
       "last_complete_poll_at": "2026-12-10T23:52:29.215504+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:49.766404+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:34.454133+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:50.620842+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:35.379583+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:52.928110+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:37.906970+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-08",
       "last_success_at": "2026-12-08T16:26:02.581761+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:52.252357+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:37.166597+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:53.279082+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:38.164968+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-10",
-      "last_success_at": "2026-12-10T17:59:53.472482+09:00"
+      "last_success_date": "2026-12-11",
+      "last_success_at": "2026-12-11T05:40:38.677365+09:00"
     }
   },
   "schema_version": 2,
@@ -10003,11 +9874,11 @@
       "last_success_at": "2026-12-11T02:46:42.544755+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-10T17:59:48.972048+09:00",
-      "last_finished_at": "2026-12-10T17:59:53.473573+09:00",
+      "last_started_at": "2026-12-11T05:40:33.817407+09:00",
+      "last_finished_at": "2026-12-11T05:40:38.678323+09:00",
       "status": "success",
-      "run_id": "48509940826",
-      "last_success_at": "2026-12-10T17:59:53.473573+09:00"
+      "run_id": "48642585879",
+      "last_success_at": "2026-12-11T05:40:38.678323+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-10T23:52:25.107159+09:00",
