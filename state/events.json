@@ -3134,7 +3134,9 @@
     "140120261210594353",
     "140120261210594383",
     "140120261210594848",
-    "140120261211595130"
+    "140120261211595130",
+    "140120261210594366",
+    "140120261211595055"
   ],
   "events": [
     {
@@ -9423,6 +9425,42 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "id": "bunbai-3657-2026-12-11",
+      "type": "bunbai",
+      "code": "3657",
+      "name": "ポールトゥウィンホールディングス",
+      "market": "プライム",
+      "margin": "貸借",
+      "announced_at": "2026-12-11T13:00:00+09:00",
+      "detail": {
+        "execution_date": null,
+        "execution_date_raw": null,
+        "execution_date_confirmed": false,
+        "notification_tracking_started": true,
+        "pending_notified": true
+      },
+      "schedule": [],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211595055.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261211595055.pdf",
+      "source_title": "株式の立会外分売に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261211595055",
+          "relation": "source",
+          "title": "株式の立会外分売に関するお知らせ",
+          "announced_at": "2026-12-11T13:00:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261211595055.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "pending",
+        "reasons": [
+          "分売実施日未取得"
+        ]
+      }
     }
   ],
   "source_health": {
@@ -9430,7 +9468,7 @@
       "last_checked_date": "2026-12-11",
       "last_success_date": "2026-12-11",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-11T13:01:00.138373+09:00",
+      "last_success_at": "2026-12-11T13:12:23.727310+09:00",
       "by_date": {
         "2026-11-11": {
           "checked_at": "2026-11-12T19:52:12.450234+09:00",
@@ -9553,20 +9591,20 @@
           "last_success_at": "2026-12-10T23:52:28.355233+09:00"
         },
         "2026-12-10": {
-          "checked_at": "2026-12-11T13:00:59.292653+09:00",
+          "checked_at": "2026-12-11T13:12:19.701184+09:00",
           "count": 222,
           "status": "success",
-          "last_success_at": "2026-12-11T13:00:59.292653+09:00"
+          "last_success_at": "2026-12-11T13:12:19.701184+09:00"
         },
         "2026-12-11": {
-          "checked_at": "2026-12-11T13:01:00.138248+09:00",
-          "count": 38,
+          "checked_at": "2026-12-11T13:12:23.727066+09:00",
+          "count": 49,
           "status": "success",
-          "last_success_at": "2026-12-11T13:01:00.138248+09:00"
+          "last_success_at": "2026-12-11T13:12:23.727066+09:00"
         }
       },
-      "last_checked_at": "2026-12-11T13:01:00.138248+09:00",
-      "last_complete_poll_at": "2026-12-11T13:01:00.138378+09:00"
+      "last_checked_at": "2026-12-11T13:12:23.727066+09:00",
+      "last_complete_poll_at": "2026-12-11T13:12:23.727318+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-11",
@@ -9776,7 +9814,7 @@
       "failure": 0
     },
     "2026-12-11": {
-      "success": 1,
+      "success": 3,
       "failure": 0
     }
   },
@@ -9887,11 +9925,11 @@
       "last_success_at": "2026-12-11T05:40:38.678323+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-11T13:00:56.994723+09:00",
-      "last_finished_at": "2026-12-11T13:01:00.148581+09:00",
+      "last_started_at": "2026-12-11T13:11:42.199512+09:00",
+      "last_finished_at": "2026-12-11T13:12:24.588664+09:00",
       "status": "success",
-      "run_id": "48710029620",
-      "last_success_at": "2026-12-11T13:01:00.148581+09:00"
+      "run_id": "48711349989",
+      "last_success_at": "2026-12-11T13:12:24.588664+09:00"
     }
   },
   "notification_log": [
