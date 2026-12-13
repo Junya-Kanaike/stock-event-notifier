@@ -7470,5 +7470,253 @@
         "吸収規模80億円未満"
       ]
     }
+  },
+  {
+    "id": "po-1723-2026-09-28",
+    "type": "po",
+    "code": "1723",
+    "name": "日本電技",
+    "market": "スタンダード",
+    "margin": "信用",
+    "announced_at": "2026-09-28T16:00:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "secondary",
+      "source_stage": "announcement",
+      "size_oku": 96.316896,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 3852600,
+      "oa_shares": 577800,
+      "total_offered_shares": 4430400,
+      "share_breakdown_complete": true,
+      "oa_marker_present": true,
+      "issue_price_yen": 2174.0,
+      "sale_price_yen": 2174.0,
+      "offer_price_yen": 2174.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-10-06",
+      "pricing_date_end": "2026-10-06",
+      "pricing_date_raw": "2026年10月6日(火)から2026年10月9日(金)までの間のいずれかの日（以下「売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-10-14",
+      "settlement_date_end": null,
+      "settlement_date_raw": "受渡期日2026年10月14日(水)（注）引受人は引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [
+        "他の日付を参照する受渡期日を確定日として扱わず除外"
+      ],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 2544.0,
+      "reference_close_date": "2026-09-28",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 11270937600,
+      "estimated_size_oku": 112.709376,
+      "effective_size_yen": 9631689600,
+      "po_threshold_ever_met": true,
+      "calculation_missing_fields": [],
+      "eligible_notified": true,
+      "latest_source_stage": "pricing",
+      "confirmed_size_yen": 9631689600,
+      "confirmed_size_oku": 96.316896,
+      "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120260924539460.pdf|https://www.release.tdnet.info/inbs/140120261006546804.pdf",
+      "calculation_recovery_attempt_date": "2026-10-19"
+    },
+    "schedule": [
+      {
+        "date": "2026-10-06",
+        "label": "pricing_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-06T03:52:39.968243+09:00",
+        "sent_by": "37359241265",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-07",
+        "label": "pricing_day+1",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-07T01:18:07.717467+09:00",
+        "sent_by": "37494590588",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-08",
+        "label": "pricing_day+2",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-08T02:03:31.744807+09:00",
+        "sent_by": "37655704685",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-14",
+        "label": "settlement",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-14T02:10:16.872307+09:00",
+        "sent_by": "38436453484",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-12",
+        "label": "pricing_day+25bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "009ec18925ca04a4dd1dc419f2081c4f864e45d25278ab5dc6948eae35eef6b9",
+        "sent_at": "2026-11-12T06:03:05.654889+09:00",
+        "sent_by": "43099724675",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-13",
+        "label": "pricing_day+26bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "951fa620508108c8745eb1ee11b588f11255a6a9c3915eadac1477d0dc061122",
+        "sent_at": "2026-11-13T06:01:19.979350+09:00",
+        "sent_by": "43306000965",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120260924539460.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261006546804.pdf",
+    "source_title": "株式の売出しに関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120260924539460",
+        "relation": "source",
+        "title": "株式の売出しに関するお知らせ",
+        "announced_at": "2026-09-28T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120260924539460.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261006546804",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-10-06T17:15:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261006546804.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "split-2820-2026-11-11",
+    "type": "split",
+    "code": "2820",
+    "name": "やまみ",
+    "market": "スタンダード",
+    "margin": "信用",
+    "announced_at": "2026-11-11T15:30:00+09:00",
+    "detail": {
+      "ratio": "2",
+      "record_date": "2026-12-31",
+      "record_date_raw": "基準日2026年12月31日",
+      "rights_final_date": "2026-12-28",
+      "rights_final_date_raw": null,
+      "rights_final_source": "traders_web",
+      "rights_final_calculation_basis": "traders_web_rights_final_date",
+      "rights_final_confirmed": true,
+      "rights_final_status": "confirmed",
+      "rights_date_conflict": false,
+      "ex_right_date": "2026-12-29",
+      "effective_date": "2027-01-01",
+      "effective_date_raw": "効力発生日 2027 年 1月 1日（金） （5） その他 今回の株式分割に際しまして、資本金の額に変更はありません。 1 2. 2027 年6月期の期末配当予想の修正 （1） 配当予想の修正理由 今回の株式分割に伴い、2026 年8月 12 日に公表いたしました 2027 年 6 月期の期末配当予想額 を下記のとおり修正いたします。なお、本修正は株式分割の",
+      "traders_rights_final_date": "2026-12-28",
+      "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261019553126.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261019553126.pdf",
+    "source_title": "株式分割及び配当予想の修正に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261019553126",
+        "relation": "source",
+        "title": "株式分割及び配当予想の修正に関するお知らせ",
+        "announced_at": "2026-11-11T15:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261019553126.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "貸借対象外"
+      ]
+    }
+  },
+  {
+    "id": "split-5537-2026-11-12",
+    "type": "split",
+    "code": "5537",
+    "name": "ＡｌｂａＬｉｎｋ",
+    "market": "グロース",
+    "margin": "貸借",
+    "announced_at": "2026-11-12T16:00:00+09:00",
+    "detail": {
+      "ratio": "2",
+      "record_date": "2026-12-31",
+      "record_date_raw": "基準日2026年12月31日",
+      "rights_final_date": "2026-12-28",
+      "rights_final_date_raw": null,
+      "rights_final_source": "traders_web",
+      "rights_final_calculation_basis": "traders_web_rights_final_date",
+      "rights_final_confirmed": true,
+      "rights_final_status": "confirmed",
+      "rights_date_conflict": false,
+      "ex_right_date": "2026-12-29",
+      "effective_date": "2026-12-16",
+      "effective_date_raw": "効力発生日）までの間に これらの株式数は変動する可能性があります。 ③ 分割の日程 基準日公告日 2026年12月16日（水曜日）（予定） 基準日 2026年12月31日（木曜日）（注） 効力発生日 2027年1月1日（金曜日） （注）当日は株主名簿管理人の休業日につき、実質的には2026年12月30日（水曜日）を基準 日とします。 （3）その他 ① 今回の",
+      "traders_rights_final_date": "2026-12-28",
+      "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+      "ratio_source": "traders_web"
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261112575279.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261112575279.pdf",
+    "source_title": "株式分割及び株式分割に伴う定款の一部変更に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261112575279",
+        "relation": "source",
+        "title": "株式分割及び株式分割に伴う定款の一部変更に関するお知らせ",
+        "announced_at": "2026-11-12T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261112575279.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "東証Prime・Standard以外"
+      ]
+    }
   }
 ]
