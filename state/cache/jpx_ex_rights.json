@@ -1,15 +1,5 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-13T20:40:42.694146+00:00",
-  "data": {
-    "5078": {
-      "code": "5078",
-      "name": "セレコーポレーション",
-      "market": "スタンダード市場",
-      "ex_right_date": "2026-12-10",
-      "record_date": "2026-12-13",
-      "rights_final_date": "2026-12-09",
-      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
-    }
-  }
+  "fetched_at": "2026-12-14T09:08:06.875193+00:00",
+  "data": {}
 }
