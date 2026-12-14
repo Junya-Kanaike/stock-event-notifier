@@ -6223,8 +6223,12 @@
         {
           "date": "2026-12-15",
           "label": "listing_day",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "a6cb2f27c56a51b44fd1d8931f4d5a5d7d370b9fc5721a4e3c6a433121a9d5af",
+          "sent_at": "2026-12-15T06:00:40.237478+09:00",
+          "sent_by": "49391590643",
+          "reference_only": false
         }
       ],
       "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
@@ -6589,8 +6593,12 @@
         {
           "date": "2026-12-15",
           "label": "listing_day",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "378ade26b8ca7270321402901edbbf669609053dadf256595ed486470a8686be",
+          "sent_at": "2026-12-15T06:00:40.325413+09:00",
+          "sent_by": "49391590643",
+          "reference_only": false
         }
       ],
       "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
@@ -8512,9 +8520,13 @@
         {
           "date": "2026-12-15",
           "label": "execution+5bd",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "f766d0c543714850ba09f3fe1ad70c2d4bf0f41432398d3d1afc166a16d1254b",
+          "sent_at": "2026-12-15T06:00:40.130877+09:00",
+          "sent_by": "49391590643",
+          "reference_only": false
         }
       ],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589329.pdf",
@@ -9537,10 +9549,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-10-31": {
-      "success": 1,
-      "failure": 0
-    },
     "2026-11-01": {
       "success": 1,
       "failure": 0
@@ -9716,6 +9724,10 @@
     "2026-12-14": {
       "success": 4,
       "failure": 0
+    },
+    "2026-12-15": {
+      "success": 3,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9815,11 +9827,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-15T03:39:40.077640+09:00",
-      "last_finished_at": "2026-12-15T03:39:40.099863+09:00",
+      "last_started_at": "2026-12-15T06:00:40.050129+09:00",
+      "last_finished_at": "2026-12-15T06:00:40.397571+09:00",
       "status": "success",
-      "run_id": "49362850036",
-      "last_success_at": "2026-12-15T03:39:40.099863+09:00"
+      "run_id": "49391590643",
+      "last_success_at": "2026-12-15T06:00:40.397571+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-15T05:41:04.778985+09:00",
@@ -12566,6 +12578,42 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "49163189522"
+    },
+    {
+      "event_id": "bunbai-296A-2026-12-01",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-15",
+      "label": "execution+5bd",
+      "attempted_at": "2026-12-15T06:00:40.130877+09:00",
+      "outcome": "accepted",
+      "notification_id": "f766d0c543714850ba09f3fe1ad70c2d4bf0f41432398d3d1afc166a16d1254b",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49391590643"
+    },
+    {
+      "event_id": "ipo-676A-2026-12-15",
+      "channel": "ipo",
+      "scheduled_for": "2026-12-15",
+      "label": "listing_day",
+      "attempted_at": "2026-12-15T06:00:40.237478+09:00",
+      "outcome": "accepted",
+      "notification_id": "a6cb2f27c56a51b44fd1d8931f4d5a5d7d370b9fc5721a4e3c6a433121a9d5af",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49391590643"
+    },
+    {
+      "event_id": "ipo-679A-2026-12-15",
+      "channel": "ipo",
+      "scheduled_for": "2026-12-15",
+      "label": "listing_day",
+      "attempted_at": "2026-12-15T06:00:40.325413+09:00",
+      "outcome": "accepted",
+      "notification_id": "378ade26b8ca7270321402901edbbf669609053dadf256595ed486470a8686be",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49391590643"
     }
   ],
   "delivery_receipt_artifacts": [
