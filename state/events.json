@@ -9507,32 +9507,32 @@
       "last_complete_poll_at": "2026-12-14T21:48:44.256073+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:03.087419+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:05.617558+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:04.009775+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:06.516570+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:06.875193+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:09.126469+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-14",
       "last_success_at": "2026-12-14T16:12:43.315980+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:06.115242+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:08.453980+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:07.136336+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:09.432862+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T18:08:07.401087+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T05:41:09.855134+09:00"
     }
   },
   "schema_version": 2,
@@ -9822,11 +9822,11 @@
       "last_success_at": "2026-12-15T03:39:40.099863+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-14T18:08:02.195677+09:00",
-      "last_finished_at": "2026-12-14T18:08:07.402241+09:00",
+      "last_started_at": "2026-12-15T05:41:04.778985+09:00",
+      "last_finished_at": "2026-12-15T05:41:09.856096+09:00",
       "status": "success",
-      "run_id": "49250912033",
-      "last_success_at": "2026-12-14T18:08:07.402241+09:00"
+      "run_id": "49387636439",
+      "last_success_at": "2026-12-15T05:41:09.856096+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-14T21:48:41.643975+09:00",
