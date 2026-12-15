@@ -6199,8 +6199,12 @@
         {
           "date": "2026-12-16",
           "label": "listing-1bd",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "0d416b43198463ed917cdd5133a53d4616e04582e658561d2f59af5674a4190b",
+          "sent_at": "2026-12-16T06:00:43.563498+09:00",
+          "sent_by": "49646205264",
+          "reference_only": false
         },
         {
           "date": "2026-12-17",
@@ -9078,9 +9082,13 @@
         {
           "date": "2026-12-16",
           "label": "execution_day",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "e76d1e3f769c9c892eb28da25163f3e18e4a811a46522578c69f4f2af1439c32",
+          "sent_at": "2026-12-16T06:00:43.343078+09:00",
+          "sent_by": "49646205264",
+          "reference_only": false
         },
         {
           "date": "2026-12-23",
@@ -9179,9 +9187,13 @@
         {
           "date": "2026-12-16",
           "label": "pricing_day",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "8d140e08b960c9770840712f0e8e84a6dd7329e38cb5453466b9fe8854ee903d",
+          "sent_at": "2026-12-16T06:00:43.793214+09:00",
+          "sent_by": "49646205264",
+          "reference_only": false
         },
         {
           "date": "2026-12-17",
@@ -9256,8 +9268,12 @@
         {
           "date": "2026-12-16",
           "label": "execution-1bd",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "d151d8eabe22b18f80b0d07b56d46d26a425da3623b4c214d86ce6683cd141fa",
+          "sent_at": "2026-12-16T06:00:42.283998+09:00",
+          "sent_by": "49646205264",
+          "reference_only": false
         },
         {
           "date": "2026-12-17",
@@ -9756,10 +9772,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-11-01": {
-      "success": 1,
-      "failure": 0
-    },
     "2026-11-02": {
       "success": 4,
       "failure": 0
@@ -9935,6 +9947,10 @@
     "2026-12-15": {
       "success": 8,
       "failure": 0
+    },
+    "2026-12-16": {
+      "success": 4,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -10035,11 +10051,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-16T00:20:36.144791+09:00",
-      "last_finished_at": "2026-12-16T00:20:36.178338+09:00",
+      "last_started_at": "2026-12-16T06:00:42.208555+09:00",
+      "last_finished_at": "2026-12-16T06:00:44.015146+09:00",
       "status": "success",
-      "run_id": "49574515900",
-      "last_success_at": "2026-12-16T00:20:36.178338+09:00"
+      "run_id": "49646205264",
+      "last_success_at": "2026-12-16T06:00:44.015146+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-16T05:41:22.611854+09:00",
@@ -12834,6 +12850,54 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "49492932154"
+    },
+    {
+      "event_id": "bunbai-7064-2026-12-09",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-16",
+      "label": "execution-1bd",
+      "attempted_at": "2026-12-16T06:00:42.283998+09:00",
+      "outcome": "accepted",
+      "notification_id": "d151d8eabe22b18f80b0d07b56d46d26a425da3623b4c214d86ce6683cd141fa",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49646205264"
+    },
+    {
+      "event_id": "bunbai-9890-2026-12-08",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-16",
+      "label": "execution_day",
+      "attempted_at": "2026-12-16T06:00:43.343078+09:00",
+      "outcome": "accepted",
+      "notification_id": "e76d1e3f769c9c892eb28da25163f3e18e4a811a46522578c69f4f2af1439c32",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49646205264"
+    },
+    {
+      "event_id": "ipo-677A-2026-12-17",
+      "channel": "ipo",
+      "scheduled_for": "2026-12-16",
+      "label": "listing-1bd",
+      "attempted_at": "2026-12-16T06:00:43.563498+09:00",
+      "outcome": "accepted",
+      "notification_id": "0d416b43198463ed917cdd5133a53d4616e04582e658561d2f59af5674a4190b",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49646205264"
+    },
+    {
+      "event_id": "po-8103-2026-12-08",
+      "channel": "po",
+      "scheduled_for": "2026-12-16",
+      "label": "pricing_day",
+      "attempted_at": "2026-12-16T06:00:43.793214+09:00",
+      "outcome": "accepted",
+      "notification_id": "8d140e08b960c9770840712f0e8e84a6dd7329e38cb5453466b9fe8854ee903d",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "49646205264"
     }
   ],
   "delivery_receipt_artifacts": [
