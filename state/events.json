@@ -5049,7 +5049,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563800.pdf|https://www.release.tdnet.info/inbs/140120261111574098.pdf",
-        "calculation_recovery_attempt_date": "2026-12-15",
+        "calculation_recovery_attempt_date": "2026-12-16",
         "latest_source_stage": "pricing",
         "calculation_recovery_last_error": "RuntimeError: https://www.release.tdnet.info/inbs/140120261104563800.pdf: RuntimeError",
         "calculation_recovery_alerted": true
@@ -5208,7 +5208,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261104563441.pdf|https://www.release.tdnet.info/inbs/140120261113580177.pdf",
-        "calculation_recovery_attempt_date": "2026-12-15",
+        "calculation_recovery_attempt_date": "2026-12-16",
         "latest_source_stage": "pricing",
         "calculation_recovery_last_error": "RuntimeError: https://www.release.tdnet.info/inbs/140120261104563441.pdf: RuntimeError",
         "calculation_recovery_alerted": true
@@ -9557,7 +9557,7 @@
         ],
         "pending_notified": true,
         "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261215597108.pdf",
-        "calculation_recovery_attempt_date": "2026-12-15",
+        "calculation_recovery_attempt_date": "2026-12-16",
         "latest_source_stage": "announcement"
       },
       "schedule": [],
@@ -9584,10 +9584,10 @@
   ],
   "source_health": {
     "tdnet": {
-      "last_checked_date": "2026-12-15",
-      "last_success_date": "2026-12-15",
+      "last_checked_date": "2026-12-16",
+      "last_success_date": "2026-12-16",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-15T19:50:31.806523+09:00",
+      "last_success_at": "2026-12-16T01:38:47.603172+09:00",
       "by_date": {
         "2026-11-16": {
           "checked_at": "2026-11-17T19:59:32.336171+09:00",
@@ -9710,14 +9710,20 @@
           "last_success_at": "2026-12-15T19:50:31.093408+09:00"
         },
         "2026-12-15": {
-          "checked_at": "2026-12-15T19:50:31.806195+09:00",
+          "checked_at": "2026-12-16T01:38:46.660420+09:00",
           "count": 388,
           "status": "success",
-          "last_success_at": "2026-12-15T19:50:31.806195+09:00"
+          "last_success_at": "2026-12-16T01:38:46.660420+09:00"
+        },
+        "2026-12-16": {
+          "checked_at": "2026-12-16T01:38:47.602915+09:00",
+          "count": 0,
+          "status": "success",
+          "last_success_at": "2026-12-16T01:38:47.602915+09:00"
         }
       },
-      "last_checked_at": "2026-12-15T19:50:31.806195+09:00",
-      "last_complete_poll_at": "2026-12-15T19:50:31.806529+09:00"
+      "last_checked_at": "2026-12-16T01:38:47.602915+09:00",
+      "last_complete_poll_at": "2026-12-16T01:38:47.603180+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-16",
@@ -10043,11 +10049,11 @@
       "last_success_at": "2026-12-16T00:05:56.577921+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-15T19:50:29.889541+09:00",
-      "last_finished_at": "2026-12-15T19:50:31.856877+09:00",
+      "last_started_at": "2026-12-16T01:38:35.264091+09:00",
+      "last_finished_at": "2026-12-16T01:38:47.641179+09:00",
       "status": "success",
-      "run_id": "49522768886",
-      "last_success_at": "2026-12-15T19:50:31.856877+09:00"
+      "run_id": "49591790325",
+      "last_success_at": "2026-12-16T01:38:47.641179+09:00"
     }
   },
   "notification_log": [
