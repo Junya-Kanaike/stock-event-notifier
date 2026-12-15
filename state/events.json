@@ -3159,7 +3159,13 @@
     "140120261215596544",
     "140120261215596618",
     "140120261215596637",
-    "140120261215596532"
+    "140120261215596532",
+    "140120261202590482",
+    "140120261210594362",
+    "140120261211595105",
+    "140120261214596462",
+    "140120261215596700",
+    "140120261215597108"
   ],
   "events": [
     {
@@ -9393,6 +9399,133 @@
           "貸借対象外"
         ]
       }
+    },
+    {
+      "id": "split-2349-2026-12-15",
+      "type": "split",
+      "code": "2349",
+      "name": "エヌアイデイ",
+      "market": "スタンダード",
+      "margin": "信用",
+      "announced_at": "2026-12-15T15:30:00+09:00",
+      "detail": {
+        "ratio": null,
+        "record_date": "2027-03-31",
+        "record_date_raw": "基準日2027年3月31日",
+        "rights_final_date": "2027-03-29",
+        "rights_final_date_raw": null,
+        "rights_final_source": "record_date_t_plus_2",
+        "rights_final_calculation_basis": "record_date_t_plus_2",
+        "rights_final_confirmed": false,
+        "rights_final_status": "provisional",
+        "rights_date_conflict": false,
+        "ex_right_date": "2027-03-30",
+        "effective_date": "2027-04-01",
+        "effective_date_raw": "効力発生日 2027年4月1日（木） （3）資本金の額の変更 今回の株式分割に際して、資本金の額の変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づく取締役会決議により、2027年4月1日 （木）をもって、当社定款の一部を以下の通りに変更いたします。 （2）変更の内容 （下"
+      },
+      "schedule": [],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594362.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261210594362.pdf",
+      "source_title": "株式分割及び株式分割に伴う定款の一部変更ならびに配当予想の修正（60周年記念配当）に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261210594362",
+          "relation": "source",
+          "title": "株式分割及び株式分割に伴う定款の一部変更ならびに配当予想の修正（60周年記念配当）に関するお知らせ",
+          "announced_at": "2026-12-15T15:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594362.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "excluded",
+        "reasons": [
+          "貸借対象外"
+        ]
+      }
+    },
+    {
+      "id": "po-4436-2026-12-15",
+      "type": "po",
+      "code": "4436",
+      "name": "ミンカブ・ジ・インフォノイド",
+      "market": "グロース",
+      "margin": "貸借",
+      "announced_at": "2026-12-15T15:30:00+09:00",
+      "detail": {
+        "parser_version": 4,
+        "po_kind": "secondary",
+        "source_stage": "announcement",
+        "size_oku": null,
+        "size_oku_min": null,
+        "size_oku_max": null,
+        "size_status": "unavailable",
+        "size_basis": null,
+        "share_count": null,
+        "oa_share_count": null,
+        "price_min_yen": null,
+        "price_max_yen": null,
+        "public_offering_shares": null,
+        "secondary_sale_shares": null,
+        "oa_shares": 0,
+        "total_offered_shares": null,
+        "share_breakdown_complete": false,
+        "oa_marker_present": false,
+        "issue_price_yen": null,
+        "sale_price_yen": null,
+        "offer_price_yen": null,
+        "dilution_pct": null,
+        "dilution_status": "unavailable",
+        "pricing_date": null,
+        "pricing_date_end": null,
+        "pricing_date_raw": null,
+        "pricing_date_confirmed": false,
+        "pricing_date_status": "unavailable",
+        "settlement_date": null,
+        "settlement_date_end": null,
+        "settlement_date_raw": null,
+        "settlement_estimated": false,
+        "settlement_date_status": "unavailable",
+        "parse_warnings": [],
+        "missing_fields": [
+          "size",
+          "dilution_pct",
+          "pricing_date",
+          "settlement_date"
+        ],
+        "notification_tracking_started": true,
+        "reference_close_yen": 522.0,
+        "reference_close_date": "2026-12-15",
+        "reference_close_source": "Yahoo Finance chart (raw close)",
+        "reference_close_kind": "announcement_close",
+        "effective_size_yen": null,
+        "po_threshold_ever_met": false,
+        "calculation_missing_fields": [
+          "total_offered_shares",
+          "effective_size_yen"
+        ],
+        "pending_notified": true
+      },
+      "schedule": [],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597108.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261215597108.pdf",
+      "source_title": "株式会社NTTデータとの資本業務提携の開始、株式の売出しの完了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ（開示事項の経過）",
+      "related_disclosures": [
+        {
+          "id": "140120261215597108",
+          "relation": "source",
+          "title": "株式会社NTTデータとの資本業務提携の開始、株式の売出しの完了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ（開示事項の経過）",
+          "announced_at": "2026-12-15T15:30:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597108.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "pending",
+        "reasons": [
+          "吸収規模未確定"
+        ]
+      }
     }
   ],
   "source_health": {
@@ -9400,7 +9533,7 @@
       "last_checked_date": "2026-12-15",
       "last_success_date": "2026-12-15",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-15T15:32:34.371508+09:00",
+      "last_success_at": "2026-12-15T15:43:02.405782+09:00",
       "by_date": {
         "2026-11-16": {
           "checked_at": "2026-11-17T19:59:32.336171+09:00",
@@ -9517,20 +9650,20 @@
           "last_success_at": "2026-12-14T21:48:43.508140+09:00"
         },
         "2026-12-14": {
-          "checked_at": "2026-12-15T15:32:33.630661+09:00",
+          "checked_at": "2026-12-15T15:43:01.427690+09:00",
           "count": 272,
           "status": "success",
-          "last_success_at": "2026-12-15T15:32:33.630661+09:00"
+          "last_success_at": "2026-12-15T15:43:01.427690+09:00"
         },
         "2026-12-15": {
-          "checked_at": "2026-12-15T15:32:34.371235+09:00",
-          "count": 63,
+          "checked_at": "2026-12-15T15:43:02.405435+09:00",
+          "count": 241,
           "status": "success",
-          "last_success_at": "2026-12-15T15:32:34.371235+09:00"
+          "last_success_at": "2026-12-15T15:43:02.405435+09:00"
         }
       },
-      "last_checked_at": "2026-12-15T15:32:34.371235+09:00",
-      "last_complete_poll_at": "2026-12-15T15:32:34.371516+09:00"
+      "last_checked_at": "2026-12-15T15:43:02.405435+09:00",
+      "last_complete_poll_at": "2026-12-15T15:43:02.405790+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-15",
@@ -9545,8 +9678,8 @@
       "last_success_at": "2026-12-15T05:41:09.126469+09:00"
     },
     "yahoo_price": {
-      "last_success_date": "2026-12-14",
-      "last_success_at": "2026-12-14T16:12:43.315980+09:00"
+      "last_success_date": "2026-12-15",
+      "last_success_at": "2026-12-15T15:43:03.071693+09:00"
     },
     "traders_split": {
       "last_success_date": "2026-12-15",
@@ -9740,7 +9873,7 @@
       "failure": 0
     },
     "2026-12-15": {
-      "success": 4,
+      "success": 5,
       "failure": 0
     }
   },
@@ -9855,11 +9988,11 @@
       "last_success_at": "2026-12-15T05:41:09.856096+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-15T15:32:32.730888+09:00",
-      "last_finished_at": "2026-12-15T15:32:34.398945+09:00",
+      "last_started_at": "2026-12-15T15:43:00.080850+09:00",
+      "last_finished_at": "2026-12-15T15:43:03.505734+09:00",
       "status": "success",
-      "run_id": "49480086565",
-      "last_success_at": "2026-12-15T15:32:34.398945+09:00"
+      "run_id": "49481563124",
+      "last_success_at": "2026-12-15T15:43:03.505734+09:00"
     }
   },
   "notification_log": [
