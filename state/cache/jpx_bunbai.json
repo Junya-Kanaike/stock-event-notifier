@@ -1,23 +1,17 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-14T20:41:09.855134+00:00",
+  "fetched_at": "2026-12-15T15:05:56.568380+00:00",
   "data": [
+    {
+      "code": "9890",
+      "name": "（株）マキヤ",
+      "execution_date": "2026-12-16",
+      "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
+    },
     {
       "code": "296A",
       "name": "令和アカウティング・ホールディングス（株）",
       "execution_date": "2026-12-08",
-      "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
-    },
-    {
-      "code": "3024",
-      "name": "クリエイト（株）",
-      "execution_date": "2026-12-01",
-      "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
-    },
-    {
-      "code": "7217",
-      "name": "（株）テイン",
-      "execution_date": "2026-11-25",
       "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
     }
   ]
