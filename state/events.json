@@ -9485,19 +9485,22 @@
       "margin": "信用",
       "announced_at": "2026-12-15T15:30:00+09:00",
       "detail": {
-        "ratio": null,
+        "ratio": "2",
         "record_date": "2027-03-31",
         "record_date_raw": "基準日2027年3月31日",
         "rights_final_date": "2027-03-29",
         "rights_final_date_raw": null,
-        "rights_final_source": "record_date_t_plus_2",
-        "rights_final_calculation_basis": "record_date_t_plus_2",
-        "rights_final_confirmed": false,
-        "rights_final_status": "provisional",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_confirmed": true,
+        "rights_final_status": "confirmed",
         "rights_date_conflict": false,
         "ex_right_date": "2027-03-30",
         "effective_date": "2027-04-01",
-        "effective_date_raw": "効力発生日 2027年4月1日（木） （3）資本金の額の変更 今回の株式分割に際して、資本金の額の変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づく取締役会決議により、2027年4月1日 （木）をもって、当社定款の一部を以下の通りに変更いたします。 （2）変更の内容 （下"
+        "effective_date_raw": "効力発生日 2027年4月1日（木） （3）資本金の額の変更 今回の株式分割に際して、資本金の額の変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づく取締役会決議により、2027年4月1日 （木）をもって、当社定款の一部を以下の通りに変更いたします。 （2）変更の内容 （下",
+        "traders_rights_final_date": "2027-03-29",
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "ratio_source": "traders_web"
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594362.pdf",
@@ -9612,7 +9615,7 @@
       "last_checked_date": "2026-12-16",
       "last_success_date": "2026-12-16",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-16T11:38:00.484235+09:00",
+      "last_success_at": "2026-12-16T11:48:36.504226+09:00",
       "by_date": {
         "2026-11-16": {
           "checked_at": "2026-11-17T19:59:32.336171+09:00",
@@ -9735,20 +9738,20 @@
           "last_success_at": "2026-12-15T19:50:31.093408+09:00"
         },
         "2026-12-15": {
-          "checked_at": "2026-12-16T11:37:59.593578+09:00",
+          "checked_at": "2026-12-16T11:48:35.792221+09:00",
           "count": 388,
           "status": "success",
-          "last_success_at": "2026-12-16T11:37:59.593578+09:00"
+          "last_success_at": "2026-12-16T11:48:35.792221+09:00"
         },
         "2026-12-16": {
-          "checked_at": "2026-12-16T11:38:00.483901+09:00",
+          "checked_at": "2026-12-16T11:48:36.503928+09:00",
           "count": 7,
           "status": "success",
-          "last_success_at": "2026-12-16T11:38:00.483901+09:00"
+          "last_success_at": "2026-12-16T11:48:36.503928+09:00"
         }
       },
-      "last_checked_at": "2026-12-16T11:38:00.483901+09:00",
-      "last_complete_poll_at": "2026-12-16T11:38:00.484244+09:00"
+      "last_checked_at": "2026-12-16T11:48:36.503928+09:00",
+      "last_complete_poll_at": "2026-12-16T11:48:36.504235+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-16",
@@ -9768,7 +9771,7 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:25.806644+09:00"
+      "last_success_at": "2026-12-16T11:48:33.636083+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-16",
@@ -10074,11 +10077,11 @@
       "last_success_at": "2026-12-16T05:41:29.876872+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-16T11:37:57.971598+09:00",
-      "last_finished_at": "2026-12-16T11:38:00.516414+09:00",
+      "last_started_at": "2026-12-16T11:48:31.758945+09:00",
+      "last_finished_at": "2026-12-16T11:48:36.547701+09:00",
       "status": "success",
-      "run_id": "49703170616",
-      "last_success_at": "2026-12-16T11:38:00.516414+09:00"
+      "run_id": "49704632742",
+      "last_success_at": "2026-12-16T11:48:36.547701+09:00"
     }
   },
   "notification_log": [

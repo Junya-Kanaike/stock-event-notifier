@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-15T20:41:25.806644+00:00",
+  "fetched_at": "2026-12-16T02:48:33.636083+00:00",
   "data": {
     "9706": [
       {
@@ -28,6 +28,16 @@
         "name": "西日本ＦＨ",
         "rights_final_date": "2027-03-29",
         "ratio": "3",
+        "effective_date": "2027-04-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "2349": [
+      {
+        "code": "2349",
+        "name": "エヌアイデイ",
+        "rights_final_date": "2027-03-29",
+        "ratio": "2",
         "effective_date": "2027-04-01",
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }
