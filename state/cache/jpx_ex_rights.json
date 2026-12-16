@@ -1,5 +1,186 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-15T20:41:28.670744+00:00",
-  "data": {}
+  "fetched_at": "2026-12-16T09:19:32.684130+00:00",
+  "data": {
+    "2207": {
+      "code": "2207",
+      "name": "ｍｅｉｔｏ",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "2820": {
+      "code": "2820",
+      "name": "やまみ",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "3371": {
+      "code": "3371",
+      "name": "ソフトクリエＨＤ",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "3490": {
+      "code": "3490",
+      "name": "アズ企画設計",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "3864": {
+      "code": "3864",
+      "name": "三菱紙",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "4124": {
+      "code": "4124",
+      "name": "大阪油化工業",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "4971": {
+      "code": "4971",
+      "name": "メック",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "5537": {
+      "code": "5537",
+      "name": "Ｇ－ＡｌｂａＬｉｎｋ",
+      "market": "グロース市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "6305": {
+      "code": "6305",
+      "name": "日立建機",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "6465": {
+      "code": "6465",
+      "name": "ホシザキ",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "6490": {
+      "code": "6490",
+      "name": "ＰＩＬＬＡＲ",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "6507": {
+      "code": "6507",
+      "name": "シンフォニア",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "6856": {
+      "code": "6856",
+      "name": "堀場製",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "7087": {
+      "code": "7087",
+      "name": "ウイルテック",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "7110": {
+      "code": "7110",
+      "name": "Ｇ－クラシコム",
+      "market": "グロース市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "7500": {
+      "code": "7500",
+      "name": "西川計測",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "7812": {
+      "code": "7812",
+      "name": "クレステック",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "9104": {
+      "code": "9104",
+      "name": "商船三井",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "9324": {
+      "code": "9324",
+      "name": "安田倉",
+      "market": "プライム市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "9731": {
+      "code": "9731",
+      "name": "白洋舎",
+      "market": "スタンダード市場",
+      "ex_right_date": "2026-12-29",
+      "record_date": "2026-12-31",
+      "rights_final_date": "2026-12-28",
+      "source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    }
+  }
 }

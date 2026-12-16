@@ -1,7 +1,13 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-15T20:41:29.875874+00:00",
+  "fetched_at": "2026-12-16T09:19:33.605535+00:00",
   "data": [
+    {
+      "code": "7064",
+      "name": "（株）ハウテレビジョン",
+      "execution_date": "2026-12-17",
+      "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
+    },
     {
       "code": "9890",
       "name": "（株）マキヤ",

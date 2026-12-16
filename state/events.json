@@ -3556,8 +3556,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -3566,7 +3566,10 @@
         "effective_date_raw": "効力発生日 2027年1月1日(金) （注）同日は株主名簿管理人の休業日のため、実質的には2026年12月30日(水)となります。 （3） その他 ①資本金の額の変更 今回の株式分割に際しまして、資本金の額の変更はありません。 ②当社取締役（監査等委員である取締役および社外取締役を除く。）に対して割り当てる譲渡制限 付株式の総数の調整 2022年6月28日開",
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
-        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -5106,8 +5109,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5116,7 +5119,10 @@
         "effective_date_raw": "効力発生日 2027年 1月 1日（金） （5）資本金の額の変更 今回の株式分割に際して、資本金の額の変更はありません。 1 2.配当予想の修正（増配） 中期経営計画に掲げる配当の基本方針に基づき、本日上方修正した通期連結業績予想を踏まえ、中間 配当金を直近の配当予想から 2 円増配し、1株当たり 39 円といたします。また、今回の株式分割に伴 い、2027",
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
-        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -5265,8 +5271,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5276,7 +5282,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -5438,8 +5447,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5449,7 +5458,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -5928,8 +5940,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5938,7 +5950,10 @@
         "effective_date_raw": "効力発生日 2027年1月1日（金曜日） （注）基準日当日は株主名簿管理人の休業日にあたり、実質的な基準日は 2026年12月30日となります。 （4）その他 ①資本金の額の変更 今回の株式分割に際して、資本金の額の変更はありません。 ②配当について 今回の株式分割は、2027年1月1日を効力発生日としていますので、2026 年12 月31 日 を基準日とす",
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
-        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -6072,8 +6087,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6083,7 +6098,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -6139,8 +6157,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6150,7 +6168,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -6282,8 +6303,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6293,7 +6314,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -6427,8 +6451,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6438,7 +6462,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -6955,7 +6982,12 @@
         "effective_date_raw": "効力発生日 2027 年1月1日（金） （3）その他 今回の株式分割に際して、資本金の額の変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づく取締役会決議により、2027年1月 1日（金）を効力発生日として、当社定款の一部を変更いたします。 （2）変更の内容 変更内容は次の",
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "traders_conflict_notified": true
+        "traders_conflict_notified": true,
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html",
+        "rights_conflict_notified": true,
+        "pending_notified": true
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261118582808.pdf",
@@ -7552,8 +7584,8 @@
         "record_date_raw": "基準日:2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -7562,7 +7594,10 @@
         "effective_date_raw": "効力発生日 : 2027年1月1日（金） 3.株式分割に伴う定款の一部変更 （1）定款変更の理由 今回の株式分割に伴い、会社法第 184 条第2項の規定に基づき、2027年1月1日（金）を もって当社定款第6条（発行可能株式総数）を変更いたします。 （2）定款変更の内容 変更の内容は下記のとおりです。（下線は変更箇所を示しております。） 現行定款 変更後 （",
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261119583151.pdf",
@@ -8055,8 +8090,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8064,7 +8099,10 @@
         "effective_date": "2027-01-01",
         "effective_date_raw": "効力発生日 2027年 1 月 1 日 （5）その他 今回の株式分割に際して、資本金の額に変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づき、2027年1月1日をもって、当社 定款第5条に定める発行可能株式総数を分割比率に合わせて変更いたします。 （2）変更の内容 （下線",
         "traders_rights_final_date": "2026-12-28",
-        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split"
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261125585738.pdf",
@@ -8368,8 +8406,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8379,7 +8417,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -8853,8 +8894,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8864,7 +8905,10 @@
         "eligible_notified": true,
         "traders_rights_final_date": "2026-12-28",
         "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
-        "ratio_source": "traders_web"
+        "ratio_source": "traders_web",
+        "jpx_ex_right_date": "2026-12-29",
+        "jpx_rights_final_date": "2026-12-28",
+        "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
       },
       "schedule": [
         {
@@ -9339,6 +9383,7 @@
           "market": "東証"
         }
       ],
+      "jpx_source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html",
       "eligibility": {
         "status": "eligible",
         "reasons": []
@@ -9782,15 +9827,15 @@
     },
     "jpx_master": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:23.631243+09:00"
+      "last_success_at": "2026-12-16T18:19:28.869593+09:00"
     },
     "jpx_margin": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:24.722194+09:00"
+      "last_success_at": "2026-12-16T18:19:29.760680+09:00"
     },
     "jpx_ex_rights": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:28.670744+09:00"
+      "last_success_at": "2026-12-16T18:19:32.684130+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-15",
@@ -9798,15 +9843,15 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T17:53:53.608474+09:00"
+      "last_success_at": "2026-12-16T18:19:32.029548+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:29.012730+09:00"
+      "last_success_at": "2026-12-16T18:19:33.313282+09:00"
     },
     "jpx_bunbai": {
       "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T05:41:29.875874+09:00"
+      "last_success_at": "2026-12-16T18:19:33.605535+09:00"
     }
   },
   "schema_version": 2,
@@ -9988,7 +10033,7 @@
       "failure": 0
     },
     "2026-12-16": {
-      "success": 6,
+      "success": 7,
       "failure": 0
     }
   },
@@ -10097,11 +10142,11 @@
       "last_success_at": "2026-12-16T18:06:24.946419+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-16T05:41:22.611854+09:00",
-      "last_finished_at": "2026-12-16T05:41:29.876872+09:00",
+      "last_started_at": "2026-12-16T18:19:28.090872+09:00",
+      "last_finished_at": "2026-12-16T18:19:33.617076+09:00",
       "status": "success",
-      "run_id": "49642358335",
-      "last_success_at": "2026-12-16T05:41:29.876872+09:00"
+      "run_id": "49762491604",
+      "last_success_at": "2026-12-16T18:19:33.617076+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-16T18:14:52.004461+09:00",
