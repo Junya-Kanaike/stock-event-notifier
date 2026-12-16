@@ -3556,8 +3556,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -3604,159 +3604,6 @@
           "announced_at": "2026-09-24T16:00:00+09:00",
           "pdf_url": "https://www.release.tdnet.info/inbs/140120260918538643.pdf",
           "market": "東証・名証"
-        }
-      ],
-      "eligibility": {
-        "status": "eligible",
-        "reasons": []
-      }
-    },
-    {
-      "id": "po-4221-2026-09-30",
-      "type": "po",
-      "code": "4221",
-      "name": "大倉工業",
-      "market": "プライム",
-      "margin": "貸借",
-      "announced_at": "2026-09-30T15:30:00+09:00",
-      "detail": {
-        "parser_version": 4,
-        "po_kind": "secondary",
-        "source_stage": "announcement",
-        "size_oku": 76.753915,
-        "size_oku_min": null,
-        "size_oku_max": null,
-        "size_status": "confirmed",
-        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
-        "share_count": null,
-        "oa_share_count": null,
-        "price_min_yen": null,
-        "price_max_yen": null,
-        "public_offering_shares": null,
-        "secondary_sale_shares": 1255800,
-        "oa_shares": 188300,
-        "total_offered_shares": 1444100,
-        "share_breakdown_complete": true,
-        "oa_marker_present": true,
-        "issue_price_yen": 5315.0,
-        "sale_price_yen": 5315.0,
-        "offer_price_yen": 5315.0,
-        "dilution_pct": null,
-        "dilution_status": "unavailable",
-        "pricing_date": "2026-10-07",
-        "pricing_date_end": "2026-10-07",
-        "pricing_date_raw": "2026年10月7日(水)から2026年10月14日(水)までの間のいずれかの日（以下「売出価格等決定日",
-        "pricing_date_confirmed": true,
-        "pricing_date_status": "confirmed",
-        "settlement_date": "2026-10-15",
-        "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日2026年10月15日(木)(注)引受人は引受価額で買取引受けを行い、売出価格で売出しを行います",
-        "settlement_estimated": false,
-        "settlement_date_status": "confirmed",
-        "parse_warnings": [],
-        "missing_fields": [
-          "dilution_pct"
-        ],
-        "notification_tracking_started": true,
-        "reference_close_yen": 5690.0,
-        "reference_close_date": "2026-09-30",
-        "reference_close_source": "Yahoo Finance chart (raw close)",
-        "reference_close_kind": "announcement_close",
-        "estimated_size_yen": 8216929000,
-        "estimated_size_oku": 82.16929,
-        "effective_size_yen": 7675391500,
-        "po_threshold_ever_met": true,
-        "calculation_missing_fields": [],
-        "eligible_notified": true,
-        "latest_source_stage": "pricing",
-        "confirmed_size_yen": 7675391500,
-        "confirmed_size_oku": 76.753915,
-        "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120260928540928.pdf|https://www.release.tdnet.info/inbs/140120261007547371.pdf",
-        "calculation_recovery_attempt_date": "2026-10-19"
-      },
-      "schedule": [
-        {
-          "date": "2026-10-07",
-          "label": "pricing_day",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "sent_at": "2026-10-07T01:18:07.959256+09:00",
-          "sent_by": "37494590588",
-          "reference_only": false
-        },
-        {
-          "date": "2026-10-08",
-          "label": "pricing_day+1",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "sent_at": "2026-10-08T02:03:31.941307+09:00",
-          "sent_by": "37655704685",
-          "reference_only": false
-        },
-        {
-          "date": "2026-10-09",
-          "label": "pricing_day+2",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "sent_at": "2026-10-09T01:59:47.142856+09:00",
-          "sent_by": "37813083933",
-          "reference_only": false
-        },
-        {
-          "date": "2026-10-15",
-          "label": "settlement",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "sent_at": "2026-10-15T00:48:03.341662+09:00",
-          "sent_by": "38592483853",
-          "reference_only": false
-        },
-        {
-          "date": "2026-11-13",
-          "label": "pricing_day+25bd",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "notification_id": "16f797408d5e4ba200e10584468046a4e7dd459df571106a9d880b50c4a00150",
-          "sent_at": "2026-11-13T06:01:20.049943+09:00",
-          "sent_by": "43306000965",
-          "reference_only": false
-        },
-        {
-          "date": "2026-11-16",
-          "label": "pricing_day+26bd",
-          "sent": true,
-          "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00",
-          "notification_id": "4dc877e58dd1d548c7e1dabac6c920066fc32346b509daa356d58aaf7fe1569e",
-          "sent_at": "2026-11-16T06:00:19.148034+09:00",
-          "sent_by": "43761172082",
-          "reference_only": false
-        }
-      ],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120260928540928.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261007547371.pdf",
-      "source_title": "株式の売出しに関するお知らせ",
-      "related_disclosures": [
-        {
-          "id": "140120260928540928",
-          "relation": "source",
-          "title": "株式の売出しに関するお知らせ",
-          "announced_at": "2026-09-30T15:30:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120260928540928.pdf",
-          "market": "東証"
-        },
-        {
-          "id": "140120261007547371",
-          "relation": "pricing",
-          "title": "売出価格等の決定に関するお知らせ",
-          "announced_at": "2026-10-07T17:00:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261007547371.pdf",
-          "market": "東証"
         }
       ],
       "eligibility": {
@@ -5109,8 +4956,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5271,8 +5118,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5447,8 +5294,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5940,8 +5787,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6087,8 +5934,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6157,8 +6004,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6303,8 +6150,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6451,8 +6298,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6799,99 +6646,6 @@
       "eligibility": {
         "status": "eligible",
         "reasons": []
-      }
-    },
-    {
-      "id": "po-249A-2026-11-16",
-      "type": "po",
-      "code": "249A",
-      "name": "ヒューマンアジャスト",
-      "market": "PRO Market",
-      "margin": "対象外",
-      "announced_at": "2026-11-16T16:15:00+09:00",
-      "detail": {
-        "parser_version": 4,
-        "po_kind": "both",
-        "source_stage": "announcement",
-        "size_oku": 0.7920132,
-        "size_oku_min": null,
-        "size_oku_max": null,
-        "size_status": "confirmed",
-        "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
-        "share_count": null,
-        "oa_share_count": null,
-        "price_min_yen": null,
-        "price_max_yen": null,
-        "public_offering_shares": 1,
-        "secondary_sale_shares": 120000,
-        "oa_shares": 1,
-        "total_offered_shares": 120002,
-        "share_breakdown_complete": true,
-        "oa_marker_present": true,
-        "issue_price_yen": 660.0,
-        "sale_price_yen": 660.0,
-        "offer_price_yen": 660.0,
-        "dilution_pct": null,
-        "dilution_status": "unavailable",
-        "pricing_date": "2026-12-11",
-        "pricing_date_end": "2026-12-11",
-        "pricing_date_raw": "価格決定日2026年12月11日（金曜日）（発行価格及び売出価格は、募集株式の払込金額以上の価格で、仮条件における需要状況等を勘案したうえで決定する。）（4）募集・売出期間2026年12月14日（月曜日）から2026年12月17日（木曜日）まで（5）払込期日2026年12月18日（金曜日）（※）オーバーアロットメントによる売出しは、公募による募集株式発行及び",
-        "pricing_date_confirmed": true,
-        "pricing_date_status": "confirmed",
-        "settlement_date": "2026-12-21",
-        "settlement_date_end": null,
-        "settlement_date_raw": "受渡期日2026年12月21日（月曜日）2.ロックアップについて（1）東京証券取引所TOKYOPROMarket及び福岡証券取引所FukuokaPROMarketにおける当社普通株式の取引（気配表記を",
-        "settlement_estimated": false,
-        "settlement_date_status": "confirmed",
-        "parse_warnings": [
-          "⚠️ Yahoo終値取得失敗 (RuntimeError)"
-        ],
-        "missing_fields": [
-          "dilution_pct"
-        ],
-        "notification_tracking_started": true,
-        "effective_size_yen": 79201320,
-        "po_threshold_ever_met": false,
-        "calculation_missing_fields": [],
-        "calculation_recovery_key": "4:https://www.release.tdnet.info/inbs/140120261116581421.pdf",
-        "calculation_recovery_attempt_date": "2026-11-17",
-        "latest_source_stage": "pricing",
-        "reference_close_yen": 340.0,
-        "reference_close_date": "2026-11-16",
-        "reference_close_source": "Yahoo Finance chart (raw close)",
-        "reference_close_kind": "announcement_close",
-        "estimated_size_yen": 78200000,
-        "estimated_size_oku": 0.782,
-        "confirmed_size_yen": 79201320,
-        "confirmed_size_oku": 0.7920132
-      },
-      "schedule": [],
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261116581421.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261211595533.pdf",
-      "source_title": "募集株式発行及び株式売出しに関する取締役会決議に関するお知らせ",
-      "related_disclosures": [
-        {
-          "id": "140120261116581421",
-          "relation": "source",
-          "title": "募集株式発行及び株式売出しに関する取締役会決議に関するお知らせ",
-          "announced_at": "2026-11-16T16:15:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261116581421.pdf",
-          "market": "東証・福証"
-        },
-        {
-          "id": "140120261211595533",
-          "relation": "pricing",
-          "title": "発行価格及び売出価格の決定及びオーバーアロットメントによる売出しの売出株式数決定のお知らせ",
-          "announced_at": "2026-12-11T16:15:00+09:00",
-          "pdf_url": "https://www.release.tdnet.info/inbs/140120261211595533.pdf",
-          "market": "東証・福証"
-        }
-      ],
-      "eligibility": {
-        "status": "excluded",
-        "reasons": [
-          "PRO Market"
-        ]
       }
     },
     {
@@ -7584,8 +7338,8 @@
         "record_date_raw": "基準日:2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8090,8 +7844,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8406,8 +8160,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8894,8 +8648,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9826,32 +9580,32 @@
       "last_complete_poll_at": "2026-12-16T20:12:43.826279+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:28.869593+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:48.404607+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:29.760680+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:49.582771+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:32.684130+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:52.622452+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-15",
       "last_success_at": "2026-12-15T15:43:03.071693+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:32.029548+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:51.675445+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:33.313282+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:53.050362+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-16",
-      "last_success_at": "2026-12-16T18:19:33.605535+09:00"
+      "last_success_date": "2026-12-17",
+      "last_success_at": "2026-12-17T05:40:53.373568+09:00"
     }
   },
   "schema_version": 2,
@@ -10142,11 +9896,11 @@
       "last_success_at": "2026-12-17T05:14:35.823238+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-16T18:19:28.090872+09:00",
-      "last_finished_at": "2026-12-16T18:19:33.617076+09:00",
+      "last_started_at": "2026-12-17T05:40:47.540277+09:00",
+      "last_finished_at": "2026-12-17T05:40:53.374604+09:00",
       "status": "success",
-      "run_id": "49762491604",
-      "last_success_at": "2026-12-16T18:19:33.617076+09:00"
+      "run_id": "49899727227",
+      "last_success_at": "2026-12-17T05:40:53.374604+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-16T20:12:41.562205+09:00",
