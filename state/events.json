@@ -3184,7 +3184,8 @@
     "140120261020553321",
     "140120261217598210",
     "140120261216597980",
-    "140120261216597937"
+    "140120261216597937",
+    "140120261214595915"
   ],
   "events": [
     {
@@ -9474,6 +9475,50 @@
           "吸収規模未確定"
         ]
       }
+    },
+    {
+      "id": "split-3131-2026-12-17",
+      "type": "split",
+      "code": "3131",
+      "name": "シンデン・ハイテックス",
+      "market": "スタンダード",
+      "margin": "信用",
+      "announced_at": "2026-12-17T15:00:00+09:00",
+      "detail": {
+        "ratio": null,
+        "record_date": "2027-01-31",
+        "record_date_raw": "基準日2027年1月31日",
+        "rights_final_date": "2027-01-27",
+        "rights_final_date_raw": null,
+        "rights_final_source": "record_date_t_plus_2",
+        "rights_final_calculation_basis": "record_date_t_plus_2",
+        "rights_final_confirmed": false,
+        "rights_final_status": "provisional",
+        "rights_date_conflict": false,
+        "ex_right_date": "2027-01-28",
+        "effective_date": "2027-02-01",
+        "effective_date_raw": "効力発生日 2027年2月 1日 (4) その他 ① 資本金の金額の変更 今回の株式分割に際しまして、資本金の額の変更はございません。 1 ② 配当について 2026年11月10日に公表いたしました「通期連結業績予想及び配当予想の修正に関するお知 らせ」に記載の2027年3月期の期末配当予想につきましては、本株式分割に伴い、1株当たり 425円（内訳:基準配"
+      },
+      "schedule": [],
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595915.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261214595915.pdf",
+      "source_title": "株式分割及び定款の一部変更に関するお知らせ",
+      "related_disclosures": [
+        {
+          "id": "140120261214595915",
+          "relation": "source",
+          "title": "株式分割及び定款の一部変更に関するお知らせ",
+          "announced_at": "2026-12-17T15:00:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595915.pdf",
+          "market": "東証"
+        }
+      ],
+      "eligibility": {
+        "status": "excluded",
+        "reasons": [
+          "貸借対象外"
+        ]
+      }
     }
   ],
   "source_health": {
@@ -9481,7 +9526,7 @@
       "last_checked_date": "2026-12-17",
       "last_success_date": "2026-12-17",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-17T14:59:15.499892+09:00",
+      "last_success_at": "2026-12-17T15:09:50.334183+09:00",
       "by_date": {
         "2026-11-17": {
           "checked_at": "2026-11-18T19:50:52.780998+09:00",
@@ -9604,20 +9649,20 @@
           "last_success_at": "2026-12-16T20:12:43.025840+09:00"
         },
         "2026-12-16": {
-          "checked_at": "2026-12-17T14:59:14.777445+09:00",
+          "checked_at": "2026-12-17T15:09:49.471761+09:00",
           "count": 162,
           "status": "success",
-          "last_success_at": "2026-12-17T14:59:14.777445+09:00"
+          "last_success_at": "2026-12-17T15:09:49.471761+09:00"
         },
         "2026-12-17": {
-          "checked_at": "2026-12-17T14:59:15.499709+09:00",
-          "count": 40,
+          "checked_at": "2026-12-17T15:09:50.333999+09:00",
+          "count": 46,
           "status": "success",
-          "last_success_at": "2026-12-17T14:59:15.499709+09:00"
+          "last_success_at": "2026-12-17T15:09:50.333999+09:00"
         }
       },
-      "last_checked_at": "2026-12-17T14:59:15.499709+09:00",
-      "last_complete_poll_at": "2026-12-17T14:59:15.499898+09:00"
+      "last_checked_at": "2026-12-17T15:09:50.333999+09:00",
+      "last_complete_poll_at": "2026-12-17T15:09:50.334189+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-17",
@@ -9943,11 +9988,11 @@
       "last_success_at": "2026-12-17T10:35:11.428754+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-17T14:59:13.626236+09:00",
-      "last_finished_at": "2026-12-17T14:59:15.513728+09:00",
+      "last_started_at": "2026-12-17T15:09:48.196448+09:00",
+      "last_finished_at": "2026-12-17T15:09:50.495008+09:00",
       "status": "success",
-      "run_id": "49988037660",
-      "last_success_at": "2026-12-17T14:59:15.513728+09:00"
+      "run_id": "49989550389",
+      "last_success_at": "2026-12-17T15:09:50.495008+09:00"
     }
   },
   "notification_log": [
