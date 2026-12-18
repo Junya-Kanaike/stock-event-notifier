@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-17T23:50:58.598590+00:00",
+  "fetched_at": "2026-12-18T05:56:03.690845+00:00",
   "data": {
     "9706": [
       {
@@ -118,6 +118,16 @@
         "name": "日本電設",
         "rights_final_date": "2027-01-27",
         "ratio": "3",
+        "effective_date": "2027-02-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "3131": [
+      {
+        "code": "3131",
+        "name": "シンデンハイテ",
+        "rights_final_date": "2027-01-27",
+        "ratio": "2",
         "effective_date": "2027-02-01",
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }

@@ -3205,7 +3205,8 @@
     "140120261216597494",
     "140120261217598746",
     "140120261218599014",
-    "140120261218599124"
+    "140120261218599124",
+    "140120261218599397"
   ],
   "events": [
     {
@@ -9535,19 +9536,22 @@
       "margin": "信用",
       "announced_at": "2026-12-17T15:00:00+09:00",
       "detail": {
-        "ratio": null,
+        "ratio": "2",
         "record_date": "2027-01-31",
         "record_date_raw": "基準日2027年1月31日",
         "rights_final_date": "2027-01-27",
         "rights_final_date_raw": null,
-        "rights_final_source": "record_date_t_plus_2",
-        "rights_final_calculation_basis": "record_date_t_plus_2",
-        "rights_final_confirmed": false,
-        "rights_final_status": "provisional",
+        "rights_final_source": "traders_web",
+        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_confirmed": true,
+        "rights_final_status": "confirmed",
         "rights_date_conflict": false,
         "ex_right_date": "2027-01-28",
         "effective_date": "2027-02-01",
-        "effective_date_raw": "効力発生日 2027年2月 1日 (4) その他 ① 資本金の金額の変更 今回の株式分割に際しまして、資本金の額の変更はございません。 1 ② 配当について 2026年11月10日に公表いたしました「通期連結業績予想及び配当予想の修正に関するお知 らせ」に記載の2027年3月期の期末配当予想につきましては、本株式分割に伴い、1株当たり 425円（内訳:基準配"
+        "effective_date_raw": "効力発生日 2027年2月 1日 (4) その他 ① 資本金の金額の変更 今回の株式分割に際しまして、資本金の額の変更はございません。 1 ② 配当について 2026年11月10日に公表いたしました「通期連結業績予想及び配当予想の修正に関するお知 らせ」に記載の2027年3月期の期末配当予想につきましては、本株式分割に伴い、1株当たり 425円（内訳:基準配",
+        "traders_rights_final_date": "2027-01-27",
+        "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+        "ratio_source": "traders_web"
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595915.pdf",
@@ -9576,7 +9580,7 @@
       "last_checked_date": "2026-12-18",
       "last_success_date": "2026-12-18",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-18T14:43:54.499952+09:00",
+      "last_success_at": "2026-12-18T14:56:06.181138+09:00",
       "by_date": {
         "2026-11-18": {
           "checked_at": "2026-11-19T19:56:14.100098+09:00",
@@ -9699,20 +9703,20 @@
           "last_success_at": "2026-12-17T20:28:47.431414+09:00"
         },
         "2026-12-17": {
-          "checked_at": "2026-12-18T14:43:53.940653+09:00",
+          "checked_at": "2026-12-18T14:56:05.249763+09:00",
           "count": 175,
           "status": "success",
-          "last_success_at": "2026-12-18T14:43:53.940653+09:00"
+          "last_success_at": "2026-12-18T14:56:05.249763+09:00"
         },
         "2026-12-18": {
-          "checked_at": "2026-12-18T14:43:54.499747+09:00",
-          "count": 109,
+          "checked_at": "2026-12-18T14:56:06.180978+09:00",
+          "count": 113,
           "status": "success",
-          "last_success_at": "2026-12-18T14:43:54.499747+09:00"
+          "last_success_at": "2026-12-18T14:56:06.180978+09:00"
         }
       },
-      "last_checked_at": "2026-12-18T14:43:54.499747+09:00",
-      "last_complete_poll_at": "2026-12-18T14:43:54.499958+09:00"
+      "last_checked_at": "2026-12-18T14:56:06.180978+09:00",
+      "last_complete_poll_at": "2026-12-18T14:56:06.181143+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-18",
@@ -9732,7 +9736,7 @@
     },
     "traders_split": {
       "last_success_date": "2026-12-18",
-      "last_success_at": "2026-12-18T08:50:58.598590+09:00"
+      "last_success_at": "2026-12-18T14:56:03.690845+09:00"
     },
     "jpx_ipo": {
       "last_success_date": "2026-12-18",
@@ -10038,11 +10042,11 @@
       "last_success_at": "2026-12-18T08:51:00.362687+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-18T14:43:52.725310+09:00",
-      "last_finished_at": "2026-12-18T14:43:54.523534+09:00",
+      "last_started_at": "2026-12-18T14:56:01.406918+09:00",
+      "last_finished_at": "2026-12-18T14:56:06.198779+09:00",
       "status": "success",
-      "run_id": "50234355808",
-      "last_success_at": "2026-12-18T14:43:54.523534+09:00"
+      "run_id": "50235941802",
+      "last_success_at": "2026-12-18T14:56:06.198779+09:00"
     }
   },
   "notification_log": [
