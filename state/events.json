@@ -9258,8 +9258,12 @@
         {
           "date": "2026-12-18",
           "label": "execution-1bd",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "c7e70182ef1977ca26d50c55968e59598f728f9c955f076c5160afc13e49a738",
+          "sent_at": "2026-12-18T16:58:17.445321+09:00",
+          "sent_by": "50252496201",
+          "reference_only": false
         },
         {
           "date": "2026-12-21",
@@ -9967,7 +9971,7 @@
       "failure": 0
     },
     "2026-12-18": {
-      "success": 6,
+      "success": 7,
       "failure": 0
     }
   },
@@ -10069,11 +10073,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-18T16:27:49.090663+09:00",
-      "last_finished_at": "2026-12-18T16:27:49.105252+09:00",
+      "last_started_at": "2026-12-18T16:58:17.360558+09:00",
+      "last_finished_at": "2026-12-18T16:58:17.573899+09:00",
       "status": "success",
-      "run_id": "50248269879",
-      "last_success_at": "2026-12-18T16:27:49.105252+09:00"
+      "run_id": "50252496201",
+      "last_success_at": "2026-12-18T16:58:17.573899+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-18T08:50:55.097459+09:00",
@@ -13060,6 +13064,18 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "50156519553"
+    },
+    {
+      "event_id": "bunbai-3657-2026-12-11",
+      "channel": "bunbai",
+      "scheduled_for": "2026-12-18",
+      "label": "execution-1bd",
+      "attempted_at": "2026-12-18T16:58:17.445321+09:00",
+      "outcome": "accepted",
+      "notification_id": "c7e70182ef1977ca26d50c55968e59598f728f9c955f076c5160afc13e49a738",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "50252496201"
     }
   ],
   "delivery_receipt_artifacts": [
