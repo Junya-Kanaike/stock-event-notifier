@@ -3197,7 +3197,9 @@
     "140120261217598600",
     "140120261214596417",
     "140120261217598675",
-    "140120261217598546"
+    "140120261217598546",
+    "140120261217598702",
+    "140120261217598846"
   ],
   "events": [
     {
@@ -9306,11 +9308,13 @@
         "estimated_size_yen": 925089000,
         "estimated_size_oku": 9.25089,
         "effective_size_yen": 925089000,
-        "calculation_missing_fields": []
+        "calculation_missing_fields": [],
+        "canceled": true,
+        "cancel_reason": "株式売出しの中止に関するお知らせ"
       },
       "schedule": [],
       "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588726.pdf",
-      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261130588726.pdf",
+      "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261217598702.pdf",
       "source_title": "株式の売出し及び主要株主の異動に関するお知らせ",
       "related_disclosures": [
         {
@@ -9320,12 +9324,20 @@
           "announced_at": "2026-12-14T16:00:00+09:00",
           "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588726.pdf",
           "market": "東証・名証"
+        },
+        {
+          "id": "140120261217598702",
+          "relation": "cancellation",
+          "title": "株式売出しの中止に関するお知らせ",
+          "announced_at": "2026-12-18T10:00:00+09:00",
+          "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598702.pdf",
+          "market": "東証・名証"
         }
       ],
       "eligibility": {
         "status": "excluded",
         "reasons": [
-          "吸収規模80億円未満"
+          "イベント中止"
         ]
       }
     },
@@ -9558,7 +9570,7 @@
       "last_checked_date": "2026-12-18",
       "last_success_date": "2026-12-18",
       "consecutive_empty_days": 0,
-      "last_success_at": "2026-12-18T10:10:27.747369+09:00",
+      "last_success_at": "2026-12-18T10:20:59.186503+09:00",
       "by_date": {
         "2026-11-18": {
           "checked_at": "2026-11-19T19:56:14.100098+09:00",
@@ -9681,20 +9693,20 @@
           "last_success_at": "2026-12-17T20:28:47.431414+09:00"
         },
         "2026-12-17": {
-          "checked_at": "2026-12-18T10:10:27.001626+09:00",
+          "checked_at": "2026-12-18T10:20:58.210750+09:00",
           "count": 175,
           "status": "success",
-          "last_success_at": "2026-12-18T10:10:27.001626+09:00"
+          "last_success_at": "2026-12-18T10:20:58.210750+09:00"
         },
         "2026-12-18": {
-          "checked_at": "2026-12-18T10:10:27.747168+09:00",
-          "count": 24,
+          "checked_at": "2026-12-18T10:20:59.186264+09:00",
+          "count": 68,
           "status": "success",
-          "last_success_at": "2026-12-18T10:10:27.747168+09:00"
+          "last_success_at": "2026-12-18T10:20:59.186264+09:00"
         }
       },
-      "last_checked_at": "2026-12-18T10:10:27.747168+09:00",
-      "last_complete_poll_at": "2026-12-18T10:10:27.747377+09:00"
+      "last_checked_at": "2026-12-18T10:20:59.186264+09:00",
+      "last_complete_poll_at": "2026-12-18T10:20:59.186510+09:00"
     },
     "jpx_master": {
       "last_success_date": "2026-12-18",
@@ -10020,11 +10032,11 @@
       "last_success_at": "2026-12-18T08:51:00.362687+09:00"
     },
     "poll_tdnet": {
-      "last_started_at": "2026-12-18T10:10:25.492988+09:00",
-      "last_finished_at": "2026-12-18T10:10:27.765057+09:00",
+      "last_started_at": "2026-12-18T10:20:56.536817+09:00",
+      "last_finished_at": "2026-12-18T10:20:59.228048+09:00",
       "status": "success",
-      "run_id": "50198797506",
-      "last_success_at": "2026-12-18T10:10:27.765057+09:00"
+      "run_id": "50200294193",
+      "last_success_at": "2026-12-18T10:20:59.228048+09:00"
     }
   },
   "notification_log": [
