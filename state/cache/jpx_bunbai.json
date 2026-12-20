@@ -1,7 +1,13 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-17T23:51:00.361497+00:00",
+  "fetched_at": "2026-12-20T20:41:19.328962+00:00",
   "data": [
+    {
+      "code": "3657",
+      "name": "ポールトゥウィンホールディングス（株）",
+      "execution_date": "2026-12-21",
+      "source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html"
+    },
     {
       "code": "7064",
       "name": "（株）ハウテレビジョン",
