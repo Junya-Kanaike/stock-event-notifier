@@ -6417,9 +6417,13 @@
         {
           "date": "2026-12-22",
           "label": "pricing_day+25bd",
-          "sent": false,
+          "sent": true,
           "not_before_jst": "06:00",
-          "action_cutoff_jst": "09:00"
+          "action_cutoff_jst": "09:00",
+          "notification_id": "d97cf1e31a25a492b98e13ee8594a0ee26fc80ddfe2806e71500e0f3d59852e5",
+          "sent_at": "2026-12-22T06:01:00.634069+09:00",
+          "sent_by": "50897997936",
+          "reference_only": false
         },
         {
           "date": "2026-12-23",
@@ -6553,8 +6557,12 @@
         {
           "date": "2026-12-22",
           "label": "listing_day",
-          "sent": false,
-          "not_before_jst": "06:00"
+          "sent": true,
+          "not_before_jst": "06:00",
+          "notification_id": "228d3a509cd69348ead6fe7bf225704f10eb04f171182347d7c07785aacc784e",
+          "sent_at": "2026-12-22T06:01:00.490169+09:00",
+          "sent_by": "50897997936",
+          "reference_only": false
         }
       ],
       "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
@@ -9275,10 +9283,6 @@
   },
   "schema_version": 2,
   "notification_stats": {
-    "2026-11-07": {
-      "success": 1,
-      "failure": 0
-    },
     "2026-11-08": {
       "success": 1,
       "failure": 0
@@ -9454,6 +9458,10 @@
     "2026-12-21": {
       "success": 4,
       "failure": 0
+    },
+    "2026-12-22": {
+      "success": 2,
+      "failure": 0
     }
   },
   "daily_system_summary": {
@@ -9554,11 +9562,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-22T05:11:03.648289+09:00",
-      "last_finished_at": "2026-12-22T05:11:03.663532+09:00",
+      "last_started_at": "2026-12-22T06:01:00.425380+09:00",
+      "last_finished_at": "2026-12-22T06:01:00.748179+09:00",
       "status": "success",
-      "run_id": "50888544290",
-      "last_success_at": "2026-12-22T05:11:03.663532+09:00"
+      "run_id": "50897997936",
+      "last_success_at": "2026-12-22T06:01:00.748179+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-22T05:41:08.779785+09:00",
@@ -12581,6 +12589,30 @@
       "reference_only": false,
       "error_type": null,
       "run_id": "50679317331"
+    },
+    {
+      "event_id": "ipo-711A-2026-12-22",
+      "channel": "ipo",
+      "scheduled_for": "2026-12-22",
+      "label": "listing_day",
+      "attempted_at": "2026-12-22T06:01:00.490169+09:00",
+      "outcome": "accepted",
+      "notification_id": "228d3a509cd69348ead6fe7bf225704f10eb04f171182347d7c07785aacc784e",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "50897997936"
+    },
+    {
+      "event_id": "po-6036-2026-11-16",
+      "channel": "po",
+      "scheduled_for": "2026-12-22",
+      "label": "pricing_day+25bd",
+      "attempted_at": "2026-12-22T06:01:00.634069+09:00",
+      "outcome": "accepted",
+      "notification_id": "d97cf1e31a25a492b98e13ee8594a0ee26fc80ddfe2806e71500e0f3d59852e5",
+      "reference_only": false,
+      "error_type": null,
+      "run_id": "50897997936"
     }
   ],
   "delivery_receipt_artifacts": [
