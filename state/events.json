@@ -9568,11 +9568,11 @@
   },
   "workflow_health": {
     "timed_notifications": {
-      "last_started_at": "2026-12-22T08:32:31.891793+09:00",
-      "last_finished_at": "2026-12-22T08:32:31.910162+09:00",
+      "last_started_at": "2026-12-22T08:42:58.675472+09:00",
+      "last_finished_at": "2026-12-22T08:42:58.697233+09:00",
       "status": "success",
-      "run_id": "50926002724",
-      "last_success_at": "2026-12-22T08:32:31.910162+09:00"
+      "run_id": "50927792357",
+      "last_success_at": "2026-12-22T08:42:58.697233+09:00"
     },
     "daily_morning": {
       "last_started_at": "2026-12-22T05:41:08.779785+09:00",
