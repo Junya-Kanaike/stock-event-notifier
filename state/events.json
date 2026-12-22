@@ -3631,8 +3631,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4756,8 +4756,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -4918,8 +4918,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5094,8 +5094,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5587,8 +5587,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5734,8 +5734,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5804,8 +5804,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -5954,8 +5954,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -6102,8 +6102,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -7420,8 +7420,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -7736,8 +7736,8 @@
         "record_date_raw": "基準日は2026年12月30日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -8224,8 +8224,8 @@
         "record_date_raw": "基準日2026年12月31日",
         "rights_final_date": "2026-12-28",
         "rights_final_date_raw": null,
-        "rights_final_source": "traders_web",
-        "rights_final_calculation_basis": "traders_web_rights_final_date",
+        "rights_final_source": "jpx_ex_rights",
+        "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
         "rights_final_confirmed": true,
         "rights_final_status": "confirmed",
         "rights_date_conflict": false,
@@ -9272,32 +9272,32 @@
       "last_complete_poll_at": "2026-12-22T21:59:42.469681+09:00"
     },
     "jpx_master": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T11:22:42.780662+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:25.931471+09:00"
     },
     "jpx_margin": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T11:22:43.779208+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:27.066684+09:00"
     },
     "jpx_ex_rights": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T11:22:45.617902+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:30.255234+09:00"
     },
     "yahoo_price": {
       "last_success_date": "2026-12-15",
       "last_success_at": "2026-12-15T15:43:03.071693+09:00"
     },
     "traders_split": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T17:23:36.921012+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:29.478213+09:00"
     },
     "jpx_ipo": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T11:22:45.899819+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:30.738874+09:00"
     },
     "jpx_bunbai": {
-      "last_success_date": "2026-12-22",
-      "last_success_at": "2026-12-22T11:22:46.314707+09:00"
+      "last_success_date": "2026-12-23",
+      "last_success_at": "2026-12-23T05:41:31.098520+09:00"
     }
   },
   "schema_version": 2,
@@ -9588,11 +9588,11 @@
       "last_success_at": "2026-12-23T02:56:28.346424+09:00"
     },
     "daily_morning": {
-      "last_started_at": "2026-12-22T11:22:41.824031+09:00",
-      "last_finished_at": "2026-12-22T11:22:46.316646+09:00",
+      "last_started_at": "2026-12-23T05:41:24.947229+09:00",
+      "last_finished_at": "2026-12-23T05:41:31.101197+09:00",
       "status": "success",
-      "run_id": "50953292868",
-      "last_success_at": "2026-12-22T11:22:46.316646+09:00"
+      "run_id": "51164596610",
+      "last_success_at": "2026-12-23T05:41:31.101197+09:00"
     },
     "poll_tdnet": {
       "last_started_at": "2026-12-22T21:59:40.271847+09:00",
