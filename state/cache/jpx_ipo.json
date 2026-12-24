@@ -1,38 +1,45 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-24T00:44:56.243816+00:00",
+  "fetched_at": "2026-12-24T20:41:24.880326+00:00",
   "data": [
     {
+      "code": "719A",
+      "name": "GMOサイバーセキュリティ byイエラエ（株）",
+      "market": "グロース",
+      "listing_date": "2027-02-03",
+      "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    },
+    {
       "code": "711A",
-      "name": "ユニテックフーズ（株）",
+      "name": "ユニテックフーズ（株） 代表者インタビュー",
       "market": "スタンダード",
       "listing_date": "2026-12-22",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
     },
     {
       "code": "686A",
-      "name": "（株）ＩＧホールディングス",
+      "name": "（株）ＩＧホールディングス 代表者インタビュー",
       "market": "スタンダード",
       "listing_date": "2026-12-18",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
     },
     {
       "code": "688A",
-      "name": "（株）コネクティ",
+      "name": "（株）コネクティ 代表者インタビュー",
       "market": "グロース",
       "listing_date": "2026-12-18",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
     },
     {
       "code": "710A",
-      "name": "（株）GROWTH VERSE",
+      "name": "（株）GROWTH VERSE 代表者インタビュー",
       "market": "グロース",
       "listing_date": "2026-12-18",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
     },
     {
       "code": "677A",
-      "name": "（株）FOLIOホールディングス",
+      "name": "（株）FOLIOホールディングス 代表者インタビュー",
       "market": "グロース",
       "listing_date": "2026-12-17",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
