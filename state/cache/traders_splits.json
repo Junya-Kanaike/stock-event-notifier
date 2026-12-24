@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-23T20:41:22.547682+00:00",
+  "fetched_at": "2026-12-24T00:44:55.219511+00:00",
   "data": {
     "9706": [
       {
@@ -1808,16 +1808,6 @@
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }
     ],
-    "7685": [
-      {
-        "code": "7685",
-        "name": "ＢＵＹＳＥＬＬ",
-        "rights_final_date": "2026-03-27",
-        "ratio": "2",
-        "effective_date": "2026-04-01",
-        "source_url": "https://www.traders.co.jp/stock_data/split"
-      }
-    ],
     "7376": [
       {
         "code": "7376",
@@ -2032,6 +2022,16 @@
       {
         "code": "7735",
         "name": "スクリン",
+        "rights_final_date": "2026-03-27",
+        "ratio": "2",
+        "effective_date": "2026-04-01",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "7685": [
+      {
+        "code": "7685",
+        "name": "バイセル",
         "rights_final_date": "2026-03-27",
         "ratio": "2",
         "effective_date": "2026-04-01",
