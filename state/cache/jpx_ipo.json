@@ -1,12 +1,19 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-25T00:40:36.211521+00:00",
+  "fetched_at": "2026-12-27T20:40:56.563488+00:00",
   "data": [
     {
       "code": "719A",
       "name": "GMOサイバーセキュリティ byイエラエ（株）",
       "market": "グロース",
       "listing_date": "2027-02-03",
+      "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    },
+    {
+      "code": "720A",
+      "name": "（株）ダイオーズ",
+      "market": "スタンダード",
+      "listing_date": "2027-02-02",
       "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
     },
     {

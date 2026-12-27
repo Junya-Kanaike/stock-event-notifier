@@ -8511,5 +8511,945 @@
         "貸借対象外"
       ]
     }
+  },
+  {
+    "id": "po-6407-2026-10-07",
+    "type": "po",
+    "code": "6407",
+    "name": "ＣＫＤ",
+    "market": "プライム",
+    "margin": "貸借",
+    "announced_at": "2026-10-07T16:00:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "secondary",
+      "source_stage": "announcement",
+      "size_oku": 194.515431,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 3570800,
+      "oa_shares": 535500,
+      "total_offered_shares": 4106300,
+      "share_breakdown_complete": true,
+      "oa_marker_present": true,
+      "issue_price_yen": 4737.0,
+      "sale_price_yen": 4737.0,
+      "offer_price_yen": 4737.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-10-19",
+      "pricing_date_end": "2026-10-19",
+      "pricing_date_raw": "2026年10月19日から2026年10月22日までの売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-10-26",
+      "settlement_date_end": "2026-10-29",
+      "settlement_date_raw": "受渡期日2026年10月26日(月)（注）引受人は引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 5930.0,
+      "reference_close_date": "2026-10-07",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 24350359000,
+      "estimated_size_oku": 243.50359,
+      "effective_size_yen": 19451543100,
+      "po_threshold_ever_met": true,
+      "calculation_missing_fields": [],
+      "eligible_notified": true,
+      "verified_calculation_source": "https://www.release.tdnet.info/inbs/140120261007547282.pdf",
+      "latest_source_stage": "pricing",
+      "confirmed_size_yen": 19451543100,
+      "confirmed_size_oku": 194.515431
+    },
+    "schedule": [
+      {
+        "date": "2026-10-19",
+        "label": "pricing_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-19T06:01:11.613596+09:00",
+        "sent_by": "39165919621",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-20",
+        "label": "pricing_day+1",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-20T06:00:20.536976+09:00",
+        "sent_by": "39323973755",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-21",
+        "label": "pricing_day+2",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-21T06:00:56.852147+09:00",
+        "sent_by": "39496837011",
+        "reference_only": false
+      },
+      {
+        "date": "2026-10-26",
+        "label": "settlement",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-10-26T06:01:08.138481+09:00",
+        "sent_by": "40233456572",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-25",
+        "label": "pricing_day+25bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "sent_at": "2026-11-25T06:00:35.299047+09:00",
+        "sent_by": "45486606776",
+        "reference_only": false,
+        "notification_id": "91db145cba64793c5c052046af6ddfe3913db1fc1175ef5ac7b32c9137df7c27",
+        "restored_from_receipt": true
+      },
+      {
+        "date": "2026-11-26",
+        "label": "pricing_day+26bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "a9dbf59ab519779d597cd4deac79afb8c48e6fb2c394405b2ee885ecfaa3299e",
+        "sent_at": "2026-11-26T06:00:18.926424+09:00",
+        "sent_by": "45700227749",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261007547282.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261019552749.pdf",
+    "source_title": "株式の売出しに関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261007547282",
+        "relation": "source",
+        "title": "株式の売出しに関するお知らせ",
+        "announced_at": "2026-10-07T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261007547282.pdf",
+        "market": "東証・名証"
+      },
+      {
+        "id": "140120261019552749",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-10-19T17:45:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261019552749.pdf"
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    },
+    "repair_history": [
+      {
+        "repair": "2026-10-17-po-table-fields",
+        "source": "https://www.release.tdnet.info/inbs/140120261007547282.pdf",
+        "previous_detail": {
+          "parser_version": 3,
+          "po_kind": "secondary",
+          "source_stage": "announcement",
+          "size_oku": 91.05515,
+          "size_oku_min": null,
+          "size_oku_max": null,
+          "size_status": "estimated",
+          "size_basis": "発表日終値×（公募株数＋売出株数＋OA株数）",
+          "share_count": null,
+          "oa_share_count": null,
+          "price_min_yen": null,
+          "price_max_yen": null,
+          "public_offering_shares": null,
+          "secondary_sale_shares": 1000000,
+          "oa_shares": 535500,
+          "total_offered_shares": 1535500,
+          "share_breakdown_complete": true,
+          "oa_marker_present": true,
+          "issue_price_yen": null,
+          "sale_price_yen": null,
+          "offer_price_yen": null,
+          "dilution_pct": 1.0,
+          "dilution_status": "confirmed",
+          "pricing_date": "2026-10-19",
+          "pricing_date_end": "2026-10-22",
+          "pricing_date_raw": "売出価格 未定（日本証券業協会の定める有価証券の引受け等に関する 規則第25条に規定される方式により、2026年10月19日（月） から2026年10月22日（木）までの間のいずれかの日（以下「売 出価格等決定日」という。）の株式会社東京証券取引所におけ る当社普通株式の終値（当日に終値のない場合は、その日に 先立つ直近日の終値）に0.90～1.00を乗じた",
+          "pricing_date_confirmed": false,
+          "pricing_date_status": "provisional",
+          "settlement_date": "2026-12-30",
+          "settlement_date_end": null,
+          "settlement_date_raw": "受渡期日の翌営業日から2026年12月30 日までの期間において、取得株式の総数 130 万株、取得価額の総額 50 億円をそれぞれ上限とする自己 株式取得を実施することを決定いたしました。自己株式の取得については、本日公表の「自己株式取得 に係る事項の決定に関するお知らせ（会社法第459条第1項の規定による定款の定めに基づく自己株式 の取得）」をご参照くだ",
+          "settlement_estimated": false,
+          "settlement_date_status": "confirmed",
+          "parse_warnings": [],
+          "missing_fields": [],
+          "notification_tracking_started": true,
+          "reference_close_yen": 5930.0,
+          "reference_close_date": "2026-10-07",
+          "reference_close_source": "Yahoo Finance chart (raw close)",
+          "reference_close_kind": "announcement_close",
+          "estimated_size_yen": 9105515000,
+          "estimated_size_oku": 91.05515,
+          "effective_size_yen": 9105515000,
+          "po_threshold_ever_met": true,
+          "calculation_missing_fields": [],
+          "eligible_notified": true
+        },
+        "previous_schedule": [
+          {
+            "date": "2026-10-19",
+            "label": "pricing_day",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          },
+          {
+            "date": "2026-10-20",
+            "label": "pricing_day+1",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          },
+          {
+            "date": "2026-10-21",
+            "label": "pricing_day+2",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          },
+          {
+            "date": "2026-12-30",
+            "label": "settlement",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          },
+          {
+            "date": "2026-11-25",
+            "label": "pricing_day+25bd",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          },
+          {
+            "date": "2026-11-26",
+            "label": "pricing_day+26bd",
+            "sent": false,
+            "action_cutoff_jst": "09:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ipo-664A-2026-11-25",
+    "type": "ipo",
+    "code": "664A",
+    "name": "ＴＯＫＩＵＭ",
+    "market": "グロース",
+    "margin": "信用",
+    "announced_at": "2026-10-19T05:41:10.020238+09:00",
+    "detail": {
+      "listing_date": "2026-11-25",
+      "eligible_notified": true
+    },
+    "schedule": [
+      {
+        "date": "2026-11-24",
+        "label": "listing-1bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "notification_id": "2c0902964a94053a67e01ca94f94714b888cbcc3e8e8d6530e98f4d0a6f7d6e4",
+        "sent_at": "2026-11-24T06:00:35.283221+09:00",
+        "sent_by": "45265157076",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-25",
+        "label": "listing_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "sent_at": "2026-11-25T06:00:34.935297+09:00",
+        "sent_by": "45486606776",
+        "reference_only": false,
+        "notification_id": "6f1b39380812ec657e7d31131eec69f584612d8c5c5dd89aee6fdbee06014551",
+        "restored_from_receipt": true
+      }
+    ],
+    "pdf_url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "split-6861-2026-10-29",
+    "type": "split",
+    "code": "6861",
+    "name": "キーエンス",
+    "market": "プライム",
+    "margin": "貸借",
+    "announced_at": "2026-10-29T16:00:00+09:00",
+    "detail": {
+      "ratio": "5",
+      "record_date": "2026-11-20",
+      "record_date_raw": "基準日:2026年11月20日",
+      "rights_final_date": "2026-11-18",
+      "rights_final_date_raw": null,
+      "rights_final_source": "traders_web",
+      "rights_final_calculation_basis": "traders_web_rights_final_date",
+      "rights_final_confirmed": true,
+      "rights_final_status": "confirmed",
+      "rights_date_conflict": false,
+      "ex_right_date": "2026-11-19",
+      "effective_date": "2026-11-21",
+      "effective_date_raw": "効力発生日 : 2026年11月21日 (土) (4)その他 今回の株式分割に際して、資本金の額の変更はありません。 -1- 3.株式分割に伴う定款の一部変更 (1)変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づき、2026年11月21日（土）をもって 当社定款の一部を変更いたします。 (2)変更の内容 (下線部分は変更箇所) 現行定款",
+      "eligible_notified": true,
+      "traders_rights_final_date": "2026-11-18",
+      "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+      "jpx_ex_right_date": "2026-11-19",
+      "jpx_rights_final_date": "2026-11-18",
+      "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "schedule": [
+      {
+        "date": "2026-11-18",
+        "label": "rights_final+0_after_close",
+        "sent": true,
+        "not_before_jst": "19:00",
+        "notification_id": "31ce1ebfca9a6d517d6ab23299f45f3c10d6e5aecff44c674a4c172e5c094ff1",
+        "sent_at": "2026-11-18T19:10:30.344999+09:00",
+        "sent_by": "44282823991",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-19",
+        "label": "rights_final+1_noon",
+        "sent": true,
+        "not_before_jst": "12:00",
+        "action_cutoff_jst": "15:30",
+        "notification_id": "61aa7dd4c42eafd7400468ef2de7e9c9bef2526e9d76eb7085d061e92ad02630",
+        "sent_at": "2026-11-19T12:09:22.521751+09:00",
+        "sent_by": "44449401021",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-26",
+        "label": "rights_final+5_preopen",
+        "sent": true,
+        "not_before_jst": "08:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "ec156d091b5357db2aec9b5355df89358bfe25eb5760496d913d793a2b69baf6",
+        "sent_at": "2026-11-26T08:00:41.555725+09:00",
+        "sent_by": "45717910563",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261028557317.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261028557317.pdf",
+    "source_title": "株式分割及び定款の一部変更に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261028557317",
+        "relation": "source",
+        "title": "株式分割及び定款の一部変更に関するお知らせ",
+        "announced_at": "2026-10-29T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261028557317.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "bunbai-7444-2026-11-10",
+    "type": "bunbai",
+    "code": "7444",
+    "name": "ハリマ共和物産",
+    "market": "スタンダード",
+    "margin": "信用",
+    "announced_at": "2026-11-10T16:00:00+09:00",
+    "detail": {
+      "execution_date": "2026-11-18",
+      "execution_date_raw": "分売実施日 株数 分売値段 買付申込数量の限度 2026年11月18日（水） 54,400株 1,817円 1,000株 （ご参考）2026年11月17日（火）にお知らせいたしました内容は下記のとおりです。 1.分 売 予 定 株 式 数 54,400株 2.分 売 実 施 日 2026年11月18日（水） 3.分 売 値 段 1,817円 4.買付申込数量",
+      "execution_date_confirmed": true,
+      "notification_tracking_started": true,
+      "eligible_notified": true
+    },
+    "schedule": [
+      {
+        "date": "2026-11-17",
+        "label": "execution-1bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "notification_id": "1d9b4b0df0d3572520ff5c7fb6e47396a3c51358f4daf3969e620c3d2f693b8c",
+        "sent_at": "2026-11-17T06:08:27.557426+09:00",
+        "sent_by": "43952224261",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-18",
+        "label": "execution_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "eb0b8e6c3a03d85c05008aeb08460419fbdc779c5aea6b83e660500064289d17",
+        "sent_at": "2026-11-18T06:00:39.169511+09:00",
+        "sent_by": "44175226877",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-26",
+        "label": "execution+5bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "88cafb8778cb853fd87725bdaeffbc7712be653750a0ab098956f6c5c3bee16a",
+        "sent_at": "2026-11-26T06:00:18.609072+09:00",
+        "sent_by": "45700227749",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261110570919.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261118582493.pdf",
+    "source_title": "株式の立会外分売に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261110570919",
+        "relation": "source",
+        "title": "株式の立会外分売に関するお知らせ",
+        "announced_at": "2026-11-10T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261110570919.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261117582271",
+        "relation": "execution",
+        "title": "株式の立会外分売実施に関するお知らせ",
+        "announced_at": "2026-11-17T17:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261117582271.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261118582493",
+        "relation": "completion",
+        "title": "株式の立会外分売終了に関するお知らせ",
+        "announced_at": "2026-11-18T10:10:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261118582493.pdf",
+        "market": "東証"
+      }
+    ],
+    "jpx_source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html",
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "bunbai-6570-2026-11-11",
+    "type": "bunbai",
+    "code": "6570",
+    "name": "共和コーポレーション",
+    "market": "スタンダード",
+    "margin": "貸借",
+    "announced_at": "2026-11-11T12:30:00+09:00",
+    "detail": {
+      "execution_date": "2026-11-19",
+      "execution_date_raw": "分売実施日 株 数 分売値段 買付申込数量の限度 2026年11月19日（木） 300,000株 2,935円 3,000株 （ご参考） 2026年11月18日（水）にお知らせいたしました内容は以下のとおりです。 1.分 売 予定 株式 数 300,000株 2.分 売 実 施 日 2026年11月19日（木） 3.分 売 値 段 2,935円 4.買付申込",
+      "execution_date_confirmed": true,
+      "notification_tracking_started": true,
+      "pending_notified": true,
+      "eligible_notified": true
+    },
+    "schedule": [
+      {
+        "date": "2026-11-18",
+        "label": "execution-1bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "notification_id": "986b3ca6c03b1a5c778fcfc69325e8cdced6ccb1d69b26cc8765a9a9f40d5c81",
+        "sent_at": "2026-11-18T16:57:37.000459+09:00",
+        "sent_by": "44262917183",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-19",
+        "label": "execution_day",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "13f5b6af36c15049f453645c8ec631858345f017e39dc62e7b0e8fba03bac2dd",
+        "sent_at": "2026-11-19T06:00:35.089104+09:00",
+        "sent_by": "44396904798",
+        "reference_only": false
+      },
+      {
+        "date": "2026-11-27",
+        "label": "execution+5bd",
+        "sent": true,
+        "not_before_jst": "06:00",
+        "action_cutoff_jst": "09:00",
+        "notification_id": "5e46177b03fa825f50f8d539ee781cad61eb5aff4390e1b21f84f03ee3b3db61",
+        "sent_at": "2026-11-27T06:00:54.410098+09:00",
+        "sent_by": "45895093057",
+        "reference_only": false
+      }
+    ],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261111572475.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261119583141.pdf",
+    "source_title": "株式の立会外分売に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261111572475",
+        "relation": "source",
+        "title": "株式の立会外分売に関するお知らせ",
+        "announced_at": "2026-11-11T12:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261111572475.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261118582831",
+        "relation": "execution",
+        "title": "株式の立会外分売実施に関するお知らせ",
+        "announced_at": "2026-11-18T16:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261118582831.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261119583141",
+        "relation": "completion",
+        "title": "株式の立会外分売終了及び主要株主の異動に関するお知らせ",
+        "announced_at": "2026-11-19T09:45:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261119583141.pdf",
+        "market": "東証"
+      }
+    ],
+    "jpx_source_url": "https://www.jpx.co.jp/markets/equities/off-auction-distro/index.html",
+    "eligibility": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  {
+    "id": "po-559A-2026-11-25",
+    "type": "po",
+    "code": "559A",
+    "name": "梅乃宿酒造",
+    "market": "スタンダード",
+    "margin": "信用",
+    "announced_at": "2026-11-25T16:00:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "secondary",
+      "source_stage": "announcement",
+      "size_oku": 9.443995,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 860000,
+      "oa_shares": 128900,
+      "total_offered_shares": 988900,
+      "share_breakdown_complete": true,
+      "oa_marker_present": true,
+      "issue_price_yen": 955.0,
+      "sale_price_yen": 955.0,
+      "offer_price_yen": 955.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-12-03",
+      "pricing_date_end": "2026-12-03",
+      "pricing_date_raw": "2026年12月3日(木)から2026年12月7日(月)までの間のいずれかの日（以下「売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-12-10",
+      "settlement_date_end": "2026-12-14",
+      "settlement_date_raw": "受渡期日2026年12月10日（木）(注)引受人は引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 1016.0,
+      "reference_close_date": "2026-11-25",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 1004722400,
+      "estimated_size_oku": 10.047224,
+      "effective_size_yen": 944399500,
+      "calculation_missing_fields": [],
+      "latest_source_stage": "pricing",
+      "po_threshold_ever_met": false,
+      "confirmed_size_yen": 944399500,
+      "confirmed_size_oku": 9.443995
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261125585982.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261203591502.pdf",
+    "source_title": "株式の売出し及び主要株主の異動に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261125585982",
+        "relation": "source",
+        "title": "株式の売出し及び主要株主の異動に関するお知らせ",
+        "announced_at": "2026-11-25T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261125585982.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261203591502",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-12-03T17:15:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591502.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "吸収規模80億円未満"
+      ]
+    }
+  },
+  {
+    "id": "split-9731-2026-11-25",
+    "type": "split",
+    "code": "9731",
+    "name": "白洋舎",
+    "market": "スタンダード",
+    "margin": "信用",
+    "announced_at": "2026-11-25T17:00:00+09:00",
+    "detail": {
+      "ratio": "2",
+      "record_date": "2026-12-30",
+      "record_date_raw": "基準日は2026年12月30日",
+      "rights_final_date": "2026-12-28",
+      "rights_final_date_raw": null,
+      "rights_final_source": "jpx_ex_rights",
+      "rights_final_calculation_basis": "jpx_ex_right_date_minus_1_business_day",
+      "rights_final_confirmed": true,
+      "rights_final_status": "confirmed",
+      "rights_date_conflict": false,
+      "ex_right_date": "2026-12-29",
+      "effective_date": "2027-01-01",
+      "effective_date_raw": "効力発生日 2027年 1 月 1 日 （5）その他 今回の株式分割に際して、資本金の額に変更はありません。 2.株式分割に伴う定款の一部変更について （1）変更の理由 今回の株式分割に伴い、会社法第184条第2項の規定に基づき、2027年1月1日をもって、当社 定款第5条に定める発行可能株式総数を分割比率に合わせて変更いたします。 （2）変更の内容 （下線",
+      "traders_rights_final_date": "2026-12-28",
+      "traders_split_source_url": "https://www.traders.co.jp/stock_data/split",
+      "jpx_ex_right_date": "2026-12-29",
+      "jpx_rights_final_date": "2026-12-28",
+      "jpx_ex_rights_source_url": "https://www.jpx.co.jp/listing/others/ex-rights/index.html"
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261125585738.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261125585738.pdf",
+    "source_title": "株式分割、株式分割に伴う定款の一部変更および株主優待制度の変更に関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261125585738",
+        "relation": "source",
+        "title": "株式分割、株式分割に伴う定款の一部変更および株主優待制度の変更に関するお知らせ",
+        "announced_at": "2026-11-25T17:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261125585738.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "貸借対象外"
+      ]
+    }
+  },
+  {
+    "id": "po-9889-2026-11-27",
+    "type": "po",
+    "code": "9889",
+    "name": "ＪＢＣＣホールディングス",
+    "market": "プライム",
+    "margin": "貸借",
+    "announced_at": "2026-11-27T15:30:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "secondary",
+      "source_stage": "announcement",
+      "size_oku": 51.666504,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 2136400,
+      "oa_shares": 320400,
+      "total_offered_shares": 2456800,
+      "share_breakdown_complete": true,
+      "oa_marker_present": true,
+      "issue_price_yen": 2103.0,
+      "sale_price_yen": 2103.0,
+      "offer_price_yen": 2103.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-12-07",
+      "pricing_date_end": "2026-12-07",
+      "pricing_date_raw": "2026年12月7日（月）から2026年12月10日（木）までの間のいずれかの日（以下、「売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-12-14",
+      "settlement_date_end": null,
+      "settlement_date_raw": "受渡期日2026年12月14日（月）（注）引受人は、引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 2249.0,
+      "reference_close_date": "2026-11-27",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 5525343200,
+      "estimated_size_oku": 55.253432,
+      "effective_size_yen": 5166650400,
+      "calculation_missing_fields": [],
+      "latest_source_stage": "pricing",
+      "po_threshold_ever_met": false,
+      "confirmed_size_yen": 5166650400,
+      "confirmed_size_oku": 51.666504
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261126587148.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592388.pdf",
+    "source_title": "株式の売出しに関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261126587148",
+        "relation": "source",
+        "title": "株式の売出しに関するお知らせ",
+        "announced_at": "2026-11-27T15:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261126587148.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261207592388",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-12-07T17:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592388.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "吸収規模80億円未満"
+      ]
+    }
+  },
+  {
+    "id": "po-1762-2026-11-27",
+    "type": "po",
+    "code": "1762",
+    "name": "高松コンストラクショングループ",
+    "market": "プライム",
+    "margin": "貸借",
+    "announced_at": "2026-11-27T15:30:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "both",
+      "source_stage": "announcement",
+      "size_oku": 66.9786,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 1662000,
+      "oa_shares": 0,
+      "total_offered_shares": 1662000,
+      "share_breakdown_complete": true,
+      "oa_marker_present": false,
+      "issue_price_yen": 4030.0,
+      "sale_price_yen": 4030.0,
+      "offer_price_yen": 4030.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-12-07",
+      "pricing_date_end": "2026-12-07",
+      "pricing_date_raw": "2026年12月7日（月）から2026年12月10日（木）までの間のいずれかの日（以下、「売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-12-10",
+      "settlement_date_end": null,
+      "settlement_date_raw": "受渡期日2026年12月10日（木）（注）引受人は、引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 4610.0,
+      "reference_close_date": "2026-11-27",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 7661820000,
+      "estimated_size_oku": 76.6182,
+      "effective_size_yen": 6697860000,
+      "calculation_missing_fields": [],
+      "latest_source_stage": "pricing",
+      "po_threshold_ever_met": false,
+      "confirmed_size_yen": 6697860000,
+      "confirmed_size_oku": 66.9786
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587795.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261207592767.pdf",
+    "source_title": "株式の売出しに関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261127587795",
+        "relation": "source",
+        "title": "株式の売出しに関するお知らせ",
+        "announced_at": "2026-11-27T15:30:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587795.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261207592767",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-12-07T16:45:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592767.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "吸収規模80億円未満"
+      ]
+    }
+  },
+  {
+    "id": "po-8006-2026-11-27",
+    "type": "po",
+    "code": "8006",
+    "name": "ユアサ・フナショク",
+    "market": "スタンダード",
+    "margin": "貸借",
+    "announced_at": "2026-11-27T16:00:00+09:00",
+    "detail": {
+      "parser_version": 4,
+      "po_kind": "secondary",
+      "source_stage": "announcement",
+      "size_oku": 21.560114,
+      "size_oku_min": null,
+      "size_oku_max": null,
+      "size_status": "confirmed",
+      "size_basis": "決定価格×（公募株数＋売出株数＋OA株数）",
+      "share_count": null,
+      "oa_share_count": null,
+      "price_min_yen": null,
+      "price_max_yen": null,
+      "public_offering_shares": null,
+      "secondary_sale_shares": 1474700,
+      "oa_shares": 0,
+      "total_offered_shares": 1474700,
+      "share_breakdown_complete": true,
+      "oa_marker_present": false,
+      "issue_price_yen": 1462.0,
+      "sale_price_yen": 1462.0,
+      "offer_price_yen": 1462.0,
+      "dilution_pct": null,
+      "dilution_status": "unavailable",
+      "pricing_date": "2026-12-07",
+      "pricing_date_end": "2026-12-07",
+      "pricing_date_raw": "2026年12月7日(月)から2026年12月10日(木)までの間のいずれかの日（以下「売出価格等決定日",
+      "pricing_date_confirmed": true,
+      "pricing_date_status": "confirmed",
+      "settlement_date": "2026-12-10",
+      "settlement_date_end": "2026-12-15",
+      "settlement_date_raw": "受渡期日2026年12月10日（木）(注)引受人は引受価額で買取引受けを行い、売出価格で売出しを行います",
+      "settlement_estimated": false,
+      "settlement_date_status": "confirmed",
+      "parse_warnings": [],
+      "missing_fields": [
+        "dilution_pct"
+      ],
+      "notification_tracking_started": true,
+      "reference_close_yen": 1428.0,
+      "reference_close_date": "2026-11-27",
+      "reference_close_source": "Yahoo Finance chart (raw close)",
+      "reference_close_kind": "announcement_close",
+      "estimated_size_yen": 2105871600,
+      "estimated_size_oku": 21.058716,
+      "effective_size_yen": 2156011400,
+      "calculation_missing_fields": [],
+      "latest_source_stage": "pricing",
+      "po_threshold_ever_met": false,
+      "confirmed_size_yen": 2156011400,
+      "confirmed_size_oku": 21.560114
+    },
+    "schedule": [],
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587344.pdf",
+    "latest_pdf_url": "https://www.release.tdnet.info/inbs/140120261203591266.pdf",
+    "source_title": "株式の売出しに関するお知らせ",
+    "related_disclosures": [
+      {
+        "id": "140120261127587344",
+        "relation": "source",
+        "title": "株式の売出しに関するお知らせ",
+        "announced_at": "2026-11-27T16:00:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261127587344.pdf",
+        "market": "東証"
+      },
+      {
+        "id": "140120261203591266",
+        "relation": "pricing",
+        "title": "売出価格等の決定に関するお知らせ",
+        "announced_at": "2026-12-07T16:20:00+09:00",
+        "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591266.pdf",
+        "market": "東証"
+      }
+    ],
+    "eligibility": {
+      "status": "excluded",
+      "reasons": [
+        "吸収規模80億円未満"
+      ]
+    }
   }
 ]
