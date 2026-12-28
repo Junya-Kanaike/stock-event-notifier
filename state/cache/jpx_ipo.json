@@ -1,7 +1,28 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-28T00:12:32.973926+00:00",
+  "fetched_at": "2026-12-28T20:41:07.110783+00:00",
   "data": [
+    {
+      "code": "721A",
+      "name": "（株）ヴィタ",
+      "market": "グロース",
+      "listing_date": "2027-02-09",
+      "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    },
+    {
+      "code": "723A",
+      "name": "（株）スリーシェイク",
+      "market": "グロース",
+      "listing_date": "2027-02-05",
+      "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    },
+    {
+      "code": "722A",
+      "name": "（株）キーストーン・パートナース",
+      "market": "スタンダード",
+      "listing_date": "2027-02-04",
+      "source_url": "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    },
     {
       "code": "719A",
       "name": "GMOサイバーセキュリティ byイエラエ（株）",
