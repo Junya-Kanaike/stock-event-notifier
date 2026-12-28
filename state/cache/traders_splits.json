@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "fetched_at": "2026-12-28T00:12:32.250359+00:00",
+  "fetched_at": "2026-12-28T06:20:14.897020+00:00",
   "data": {
     "9706": [
       {
@@ -89,6 +89,16 @@
         "rights_final_date": "2027-02-10",
         "ratio": "10",
         "effective_date": "2027-02-16",
+        "source_url": "https://www.traders.co.jp/stock_data/split"
+      }
+    ],
+    "8957": [
+      {
+        "code": "8957",
+        "name": "東急ＲＥ",
+        "rights_final_date": "2027-01-27",
+        "ratio": "2",
+        "effective_date": "2027-02-01",
         "source_url": "https://www.traders.co.jp/stock_data/split"
       }
     ],
